@@ -11,3 +11,8 @@ document.querySelectorAll('.regua').forEach(function (regua) {
   regua.hidden = false;
   mostra();
 });
+
+// No celular, fecha o menu ao escolher um atalho da própria página.
+document.querySelectorAll('#menu a[href^="#"]').forEach(function (a) {
+  a.addEventListener('click', function () { var m = document.getElementById('menu'); if (m.matches(':popover-open')) m.hidePopover(); });
+});

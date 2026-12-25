@@ -8,11 +8,122 @@
     "video": "https://youtu.be/Gyu-fHR8u8w",
     "custo": "Cerca de 10 a 21 Divines, com a base",
     "risco": "Fraturar o mod certo, com 25% de chance por tentativa",
-    "imagem": ["dueling-wand-grande.webp", 100, 300],
+    "imagem": [
+      "dueling-wand-grande.webp",
+      100,
+      300
+    ],
     "item": "Dueling Wand",
     "nota": "Os quatro mods obrigatórios",
-    "mods": ["+4 to Level of all Cold Spell Skills", "+1 to Level of all Spell Skills", "24% increased Curse Magnitudes", "45% increased Exposure Effect"],
+    "mods": [
+      "+4 to Level of all Cold Spell Skills",
+      "+1 to Level of all Spell Skills",
+      "24% increased Curse Magnitudes",
+      "45% increased Exposure Effect"
+    ],
+    "atualizado": "25/12/2026",
+    "grupo": "Armas",
+    "menu": "Wand para caster",
+    "icone": [
+      "dueling-wand.webp",
+      13,
+      40
+    ]
+  },
+  {
+    "slug": "slipstrike-vest-evasion",
+    "grupo": "Armaduras",
+    "menu": "Peitoral com 3.000 de Evasion",
+    "icone": [
+      "slipstrike-vest.webp",
+      27,
+      40
+    ],
+    "titulo": "Craft de Slipstrike Vest com Evasion",
+    "resumo": "Um peitoral com mais de 3.000 de Evasion e três resistências, feito a partir de uma base mágica. São dez etapas, e o segredo é marcar os mods ruins com Incurable Hide e refazer todos de uma vez.",
+    "chamada": "Peitoral com mais de 3.000 de Evasion e três resistências, a partir de uma base mágica.",
+    "video": "https://youtu.be/giriVDMU3eY",
+    "custo": "Cerca de 18 Divines, com a base",
+    "risco": "Os mods refeitos no Reforging Bench ficam fraturados",
+    "imagem": [
+      "slipstrike-vest-grande.webp",
+      191,
+      290
+    ],
+    "item": "Slipstrike Vest",
+    "nota": "3.046 de Evasion no fim do vídeo",
+    "mods": [
+      "109% increased Evasion Rating",
+      "+88 to Evasion Rating, 40% increased Evasion Rating",
+      "+250 to Evasion Rating",
+      "Cold +44%, Fire +41%, Chaos +27%"
+    ],
+    "autor": "ChibaTTV",
+    "atualizado": "25/12/2026",
+    "destaque": true
+  },
+  {
+    "slug": "vile-robe-energy-shield",
+    "grupo": "Armaduras",
+    "menu": "Robe com 740 de Energy Shield",
+    "icone": [
+      "vile-robe.webp",
+      27,
+      40
+    ],
+    "titulo": "Craft de Vile Robe com Energy Shield",
+    "resumo": "Uma Robe com cerca de 740 de Energy Shield, resistências e vida. São oito etapas de um craft simples de repetir, mas com lucro baixo: parte das peças vale menos do que custou.",
+    "chamada": "Robe com cerca de 740 de Energy Shield, resistências e vida. Simples de repetir, com lucro baixo.",
+    "video": "https://youtu.be/WAHMnu37mkg",
+    "custo": "Cerca de 14 Divines por tentativa",
+    "risco": "Uma das três Robes do vídeo ficou abaixo do custo",
+    "imagem": [
+      "vile-robe-grande.webp",
+      191,
+      290
+    ],
+    "item": "Vile Robe",
+    "nota": "738 de Energy Shield no fim do vídeo",
+    "mods": [
+      "105% increased Energy Shield",
+      "+84 to maximum Energy Shield",
+      "+193 to maximum Life",
+      "Cold +44%, Chaos +25%, Intelligence +32"
+    ],
+    "autor": "ChibaTTV",
     "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "joias-fubgun",
+    "grupo": "Anéis e joias",
+    "menu": "Joias da build do Fubgun",
+    "icone": [
+      "sapphire.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft das joias da build do Fubgun",
+    "resumo": "Sapphire, Emerald e Ruby com bônus que se ativam quando as três cores estão na árvore: Exposure, Blind e Debilitate. É o craft mais simples do site, com uma decisão de 50% em cada joia.",
+    "chamada": "Sapphire, Emerald e Ruby com Exposure, Blind e Debilitate. O craft mais simples do site.",
+    "video": "https://youtu.be/-fKY1DVyGlM",
+    "custo": "Cerca de 4 a 15 Divines por joia",
+    "risco": "50% de chance de perder o sufixo bom",
+    "imagem": [
+      "sapphire.webp",
+      112,
+      112
+    ],
+    "item": "Sapphire",
+    "nota": "A primeira das três joias",
+    "mods": [
+      "20% increased maximum Energy Shield",
+      "11% increased Elemental Damage",
+      "Recover 2% of maximum Mana on Kill",
+      "Inflict Elemental Exposure on Hit"
+    ],
+    "autor": "ChibaTTV",
+    "atualizado": "25/12/2026",
+    "etapas": "3 na Sapphire, 2 na Emerald e 3 na Ruby"
   },
   {
     "slug": "anel-item-rarity",
@@ -23,10 +134,24 @@
     "video": "https://youtu.be/jxR1-YrligI",
     "custo": "Cerca de 0,2 a 5 Divines, sem a base",
     "risco": "Os dois Exalted e o Reforge final são sorte",
-    "imagem": ["gold-ring.png", 94, 94],
+    "imagem": [
+      "gold-ring.png",
+      94,
+      94
+    ],
     "item": "Gold Ring",
     "nota": "Exemplo de base, item level 75+",
-    "mods": ["Adds 14 to 23 Cold damage to Attacks (T3)", "17% increased Rarity of Items found (T1)"],
-    "atualizado": "25/12/2026"
+    "mods": [
+      "Adds 14 to 23 Cold damage to Attacks (T3)",
+      "17% increased Rarity of Items found (T1)"
+    ],
+    "atualizado": "25/12/2026",
+    "grupo": "Anéis e joias",
+    "menu": "Anel com Item Rarity",
+    "icone": [
+      "gold-ring.png",
+      40,
+      40
+    ]
   }
 ]
