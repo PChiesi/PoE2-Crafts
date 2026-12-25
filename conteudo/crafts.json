@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "wand-caster",
+    "titulo": "Craft de Wand para caster",
+    "resumo": "Uma Dueling Wand com +4 Cold ou Lightning, +1 em todas as Spell Skills, Curse Magnitudes e Exposure Effect, feita para a build do Fubgun. São nove etapas, e o maior risco está na segunda: fraturar o mod certo.",
+    "chamada": "Dueling Wand com +4 Cold ou Lightning, Curse Magnitudes e Exposure Effect, para a build do Fubgun.",
+    "autor": "ChibaTTV",
+    "video": "https://youtu.be/Gyu-fHR8u8w",
+    "custo": "Cerca de 10 a 21 Divines, com a base",
+    "risco": "Fraturar o mod certo, com 25% de chance por tentativa",
+    "imagem": ["dueling-wand-grande.webp", 100, 300],
+    "item": "Dueling Wand",
+    "nota": "Os quatro mods obrigatórios",
+    "mods": ["+4 to Level of all Cold Spell Skills", "+1 to Level of all Spell Skills", "24% increased Curse Magnitudes", "45% increased Exposure Effect"],
+    "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "anel-item-rarity",
+    "titulo": "Craft de anel com Item Rarity",
+    "resumo": "Um anel raro de ataque com dano fixo, resistências e Item Rarity, feito a partir de uma base mágica barata. São seis etapas, e dá para parar na terceira se o anel não prometer.",
+    "chamada": "Anel raro de ataque com dano fixo, resistências e raridade, a partir de uma base mágica barata.",
+    "autor": "Fre drik",
+    "video": "https://youtu.be/jxR1-YrligI",
+    "custo": "Cerca de 0,2 a 5 Divines, sem a base",
+    "risco": "Os dois Exalted e o Reforge final são sorte",
+    "imagem": ["gold-ring.png", 94, 94],
+    "item": "Gold Ring",
+    "nota": "Exemplo de base, item level 75+",
+    "mods": ["Adds 14 to 23 Cold damage to Attacks (T3)", "17% increased Rarity of Items found (T1)"],
+    "atualizado": "25/12/2026"
+  }
+]
