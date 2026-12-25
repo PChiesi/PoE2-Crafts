@@ -14,6 +14,11 @@ Os crafts são dos autores dos vídeos. Este site só organiza os passos.
 | Slipstrike Vest com Evasion | ChibaTTV | https://youtu.be/giriVDMU3eY |
 | Vile Robe com Energy Shield | ChibaTTV | https://youtu.be/WAHMnu37mkg |
 | Joias da build do Fubgun | ChibaTTV | https://youtu.be/-fKY1DVyGlM |
+| Espada de uma mão física | Diztoh | https://youtu.be/bL2fKUsnooQ |
+| Espada de duas mãos | Diztoh | https://youtu.be/2mrbDno6WT8 |
+| Maça de duas mãos para Warrior | Diztoh | https://youtu.be/Z3SUGNgGlSk |
+| Amuleto +4 com Spirit | Diztoh | https://youtu.be/iCCO2VUEHgQ |
+| Amuleto +3 com Spirit | Diztoh | https://youtu.be/dMXYtfgida8 |
 | Anel com Item Rarity | Fre drik | https://youtu.be/jxR1-YrligI |
 
 Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as imagens dos itens pertencem à Grinding Gear Games. As fontes Alegreya usam a licença SIL OFL (veja `fontes/`).

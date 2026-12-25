@@ -31,6 +31,99 @@
     ]
   },
   {
+    "slug": "espada-uma-mao",
+    "grupo": "Armas",
+    "menu": "Espada de uma mão",
+    "icone": [
+      "kalguuran-shortsword.webp",
+      26,
+      40
+    ],
+    "titulo": "Craft de espada de uma mão física",
+    "resumo": "Uma Kalguuran Shortsword com +4 em Melee Skills, três soquetes e cerca de 760 de DPS físico. São nove etapas de um craft caro, que mostra como usar os Omens para trocar só o mod que você quer.",
+    "chamada": "Kalguuran Shortsword com +4 em Melee Skills e cerca de 760 de DPS físico. Craft caro, para uso próprio.",
+    "video": "https://youtu.be/bL2fKUsnooQ",
+    "custo": "Orçamento de cerca de 200 Divines",
+    "risco": "Cada tentativa a partir da quarta etapa custa vários Divines",
+    "imagem": [
+      "kalguuran-shortsword-grande.webp",
+      192,
+      296
+    ],
+    "item": "Kalguuran Shortsword",
+    "nota": "328–685 de dano no fim do vídeo",
+    "mods": [
+      "164% increased Physical Damage",
+      "Adds 31 to 64 Physical Damage",
+      "+4 to Level of all Melee Skills",
+      "44% increased Critical Hit Chance"
+    ],
+    "autor": "Diztoh",
+    "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "espada-duas-maos",
+    "grupo": "Armas",
+    "menu": "Espada de duas mãos",
+    "icone": [
+      "greatsword.webp",
+      19,
+      40
+    ],
+    "titulo": "Craft de espada de duas mãos",
+    "resumo": "Uma Greatsword com +3 em Attack Skills, dano físico e efeitos refeitos no Reforging Bench. São onze etapas a partir de uma base mágica barata.",
+    "chamada": "Greatsword com +3 em Attack Skills, a partir de uma base mágica barata. Bom craft de arma para começar.",
+    "video": "https://youtu.be/2mrbDno6WT8",
+    "custo": "Cerca de 8 Divines, com a base",
+    "risco": "O prefixo profanado e os sufixos refeitos são sorte",
+    "imagem": [
+      "greatsword-grande.webp",
+      148,
+      312
+    ],
+    "item": "Greatsword",
+    "nota": "322–767 de dano no fim do vídeo",
+    "mods": [
+      "130% increased Physical Damage",
+      "Adds 21 to 53 Physical Damage",
+      "+3 to Level of all Attack Skills",
+      "+18 to Maximum Rage"
+    ],
+    "autor": "Diztoh",
+    "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "maca-duas-maos",
+    "grupo": "Armas",
+    "menu": "Maça de duas mãos",
+    "icone": [
+      "massive-greathammer.webp",
+      19,
+      40
+    ],
+    "titulo": "Craft de maça de duas mãos para Warrior",
+    "resumo": "Uma Massive Greathammer de três soquetes com +3 em Attack Skills e perto de 900 de DPS físico. São oito etapas a partir de uma base normal.",
+    "chamada": "Massive Greathammer de três soquetes com +3 em Attack Skills e perto de 900 de DPS físico.",
+    "video": "https://youtu.be/Z3SUGNgGlSk",
+    "custo": "Cerca de 12 Divines, com a base",
+    "risco": "A Essence do +3 pode levar embora um mod bom",
+    "imagem": [
+      "massive-greathammer-grande.webp",
+      147,
+      304
+    ],
+    "item": "Massive Greathammer",
+    "nota": "632–901 de dano no fim do vídeo",
+    "mods": [
+      "151% increased Physical Damage",
+      "69% increased Physical Damage, +163 Accuracy",
+      "+3 to Level of all Attack Skills",
+      "21% increased Attack Speed"
+    ],
+    "autor": "Diztoh",
+    "atualizado": "25/12/2026"
+  },
+  {
     "slug": "slipstrike-vest-evasion",
     "grupo": "Armaduras",
     "menu": "Peitoral com 3.000 de Evasion",
@@ -94,8 +187,70 @@
     "atualizado": "25/12/2026"
   },
   {
+    "slug": "amuleto-4-spirit",
+    "grupo": "Anéis, amuletos e joias",
+    "menu": "Amuleto +4 com Spirit",
+    "icone": [
+      "gold-amulet.webp",
+      39,
+      40
+    ],
+    "titulo": "Craft de amuleto +4 com Spirit",
+    "resumo": "Um Gold Amulet com +4 em Melee Skills, 50 de Spirit e Rarity. São nove etapas, e o truque é a Essence of the Breach, que aumenta a qualidade máxima e transforma o +3 em +4.",
+    "chamada": "Gold Amulet com +4 em Melee Skills, 50 de Spirit e Rarity. A qualidade máxima extra transforma o +3 em +4.",
+    "video": "https://youtu.be/iCCO2VUEHgQ",
+    "custo": "Cerca de 32 a 67 Divines, sem a base",
+    "risco": "Cada tentativa de Spirit custa cerca de 9 Divines",
+    "imagem": [
+      "gold-amulet-grande.webp",
+      195,
+      198
+    ],
+    "item": "Gold Amulet",
+    "nota": "34% de qualidade no fim do vídeo",
+    "mods": [
+      "+4 to Level of all Melee Skills",
+      "+50 to Spirit",
+      "+88 to maximum Life",
+      "Rarity 19% e 10%"
+    ],
+    "autor": "Diztoh",
+    "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "amuleto-3-spirit",
+    "grupo": "Anéis, amuletos e joias",
+    "menu": "Amuleto +3 com Spirit",
+    "icone": [
+      "gold-amulet.webp",
+      39,
+      40
+    ],
+    "titulo": "Craft de amuleto +3 com Spirit",
+    "resumo": "Um Gold Amulet com +3 em Melee Skills e 40 de Spirit. São seis etapas, e as marcas da liga travam quatro mods para você tentar o Spirit sem risco para o resto.",
+    "chamada": "Gold Amulet com +3 em Melee Skills e 40 de Spirit. Dá para tentar o Spirit sem arriscar o resto.",
+    "video": "https://youtu.be/dMXYtfgida8",
+    "custo": "Cerca de 30 a 54 Divines, com a base",
+    "risco": "O número de tentativas até o Spirit é sorte",
+    "imagem": [
+      "gold-amulet-grande.webp",
+      195,
+      198
+    ],
+    "item": "Gold Amulet",
+    "nota": "Sai em cerca de dez tentativas",
+    "mods": [
+      "+3 to Level of all Melee Skills",
+      "+40 to Spirit",
+      "27% increased Evasion Rating",
+      "+30% to Lightning Resistance"
+    ],
+    "autor": "Diztoh",
+    "atualizado": "25/12/2026"
+  },
+  {
     "slug": "joias-fubgun",
-    "grupo": "Anéis e joias",
+    "grupo": "Anéis, amuletos e joias",
     "menu": "Joias da build do Fubgun",
     "icone": [
       "sapphire.webp",
@@ -146,7 +301,7 @@
       "17% increased Rarity of Items found (T1)"
     ],
     "atualizado": "25/12/2026",
-    "grupo": "Anéis e joias",
+    "grupo": "Anéis, amuletos e joias",
     "menu": "Anel com Item Rarity",
     "icone": [
       "gold-ring.png",
