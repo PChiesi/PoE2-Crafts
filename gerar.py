@@ -14,7 +14,7 @@ URL = "https://pchiesi.github.io/PoE2-Crafts/"
 SITE = "PoE2 Crafts"
 crafts = json.loads((RAIZ / "conteudo/crafts.json").read_text("utf-8"))
 
-RODAPE = """<footer><p>Os crafts são dos autores dos vídeos creditados em cada página. Este site só organiza os passos em português, com buscas prontas no trade.</p>
+RODAPE = """<footer><p>Os crafts são dos autores creditados em cada página. Este site só organiza os passos em português, com buscas prontas no trade.</p>
 <p>Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as imagens dos itens pertencem à Grinding Gear Games.</p></footer>"""
 
 
@@ -56,7 +56,9 @@ def etapas(html):
 
 
 def credito(c):
-    return f'<p class="credito"><b>Craft de {e(c["autor"])}</b><br><a href="{c["video"]}" target="_blank" rel="noopener">Assista ao vídeo original no YouTube</a></p>'
+    # "fonte" no crafts.json indica um guia em texto. Sem ela, a fonte é um vídeo do YouTube.
+    chamada = f'Leia o guia original no {e(c["fonte"])}' if "fonte" in c else "Assista ao vídeo original no YouTube"
+    return f'<p class="credito"><b>Craft de {e(c["autor"])}</b><br><a href="{c["video"]}" target="_blank" rel="noopener">{chamada}</a></p>'
 
 
 def dados(c, passos):
@@ -81,7 +83,7 @@ for c in crafts:
     (pasta / "index.html").write_text(pagina(f"{c['titulo']} | {SITE}", c["resumo"], corpo, "../", f"{URL}{c['slug']}/", menu("../", c, secoes)), "utf-8")
 
     grupos.setdefault(c["grupo"], []).append(f"""<li class="linha"><div class="foto"><img src="img/{img}" alt="" width="{larg}" height="{alt}"></div>
-<div><h3><a href="{c['slug']}/">{e(c['titulo'])}</a></h3><p>{e(c['chamada'])}</p><p class="autor">Craft de {e(c['autor'])}, <a href="{c['video']}" target="_blank" rel="noopener">vídeo no YouTube</a></p></div>
+<div><h3><a href="{c['slug']}/">{e(c['titulo'])}</a></h3><p>{e(c['chamada'])}</p><p class="autor">Craft de {e(c['autor'])}, <a href="{c['video']}" target="_blank" rel="noopener">{f"guia no {e(c['fonte'])}" if "fonte" in c else "vídeo no YouTube"}</a></p></div>
 {dados(c, passos)}</li>""")
 
     # A régua da página inicial usa o craft marcado com "destaque" no crafts.json
@@ -95,7 +97,7 @@ for c in crafts:
 <label class="regua" hidden><output></output><input type="range" min="1" max="{len(passos)}" value="{len(passos)}" aria-label="Etapa do craft"></label></div></section>"""
 
 desc = "Crafts de Path of Exile 2 explicados em português, etapa por etapa, com ícones do jogo, custos e buscas prontas no trade."
-inicio = f"""<main><section class="abre"><h1>Crafts de Path of Exile 2, etapa por etapa</h1><p>Vídeos da comunidade explicados em português, com os custos e as buscas prontas no trade.</p></section>
+inicio = f"""<main><section class="abre"><h1>Crafts de Path of Exile 2, etapa por etapa</h1><p>Vídeos e guias da comunidade explicados em português, com os custos e as buscas prontas no trade.</p></section>
 <section class="lista">{''.join(f'<h2>{e(g)}</h2><ul>{"".join(ls)}</ul>' for g, ls in grupos.items())}</section>
 {destaque}</main>"""
 (RAIZ / "index.html").write_text(pagina(f"{SITE} | Path of Exile 2 em português", desc, inicio, "", URL, menu("")), "utf-8")

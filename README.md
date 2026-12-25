@@ -6,9 +6,9 @@ Site: https://pchiesi.github.io/PoE2-Crafts/
 
 ## Créditos
 
-Os crafts são dos autores dos vídeos. Este site só organiza os passos.
+Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos.
 
-| Craft | Autor | Vídeo |
+| Craft | Autor | Fonte |
 | --- | --- | --- |
 | Wand para caster | ChibaTTV | https://youtu.be/Gyu-fHR8u8w |
 | Slipstrike Vest com Evasion | ChibaTTV | https://youtu.be/giriVDMU3eY |
@@ -17,6 +17,11 @@ Os crafts são dos autores dos vídeos. Este site só organiza os passos.
 | Espada de uma mão física | Diztoh | https://youtu.be/bL2fKUsnooQ |
 | Espada de duas mãos | Diztoh | https://youtu.be/2mrbDno6WT8 |
 | Maça de duas mãos para Warrior | Diztoh | https://youtu.be/Z3SUGNgGlSk |
+| Crossbow para Incendiary Shot | PKHI | https://youtu.be/ZB62LnVJeic |
+| Maça de uma mão para Thorns | shayd | https://maxroll.gg/poe2/build-guides/thorns-ritualist |
+| Luvas +2 Projectile | XTheFarmerX | https://youtu.be/nMAnCiIoKEo |
+| Elmo com 500 de Energy Shield | soul_gaming | https://youtu.be/Y9gX-ycu8A8 |
+| Robe com Heart of Ice | animeprincess, com método de xshiroo | https://mobalytics.gg/poe-2/guides/cold-spellcaster-es-body-armour-heart-of-ice-crafting-guide |
 | Amuleto +4 com Spirit | Diztoh | https://youtu.be/iCCO2VUEHgQ |
 | Amuleto +3 com Spirit | Diztoh | https://youtu.be/dMXYtfgida8 |
 | Anel com Item Rarity | Fre drik | https://youtu.be/jxR1-YrligI |
@@ -27,5 +32,5 @@ Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as image
 
 1. Crie `conteudo/<slug>.html` com as buscas, as etapas e os custos, no formato dos que já existem.
 2. Coloque os ícones em `img/`.
-3. Descreva o craft em `conteudo/crafts.json`, com o autor e o link do vídeo. O campo `grupo` diz em que parte do menu lateral ele aparece, e `"destaque": true` escolhe o craft da régua da página inicial.
+3. Descreva o craft em `conteudo/crafts.json`, com o autor e o link da fonte em `video`. Se a fonte for um guia em texto, preencha também `fonte` com o nome do site, como `Maxroll`. O campo `grupo` diz em que parte do menu lateral ele aparece, e `"destaque": true` escolhe o craft da régua da página inicial.
 4. Rode `python3 gerar.py` e suba o resultado. Não edite os `index.html` à mão.

@@ -124,6 +124,68 @@
     "atualizado": "25/12/2026"
   },
   {
+    "slug": "crossbow-incendiary-shot",
+    "grupo": "Armas",
+    "menu": "Crossbow de Incendiary Shot",
+    "icone": [
+      "extravagant-crossbow.webp",
+      19,
+      40
+    ],
+    "titulo": "Craft de crossbow para Incendiary Shot",
+    "resumo": "Uma Extravagant Crossbow de três soquetes com dois mods que dobram projéteis e o dano elemental convertido em Fire. São nove etapas, com os três sufixos garantidos.",
+    "chamada": "Extravagant Crossbow com chance de dobrar projéteis e dano elemental todo em Fire. Os três sufixos são garantidos.",
+    "autor": "PKHI",
+    "video": "https://youtu.be/ZB62LnVJeic",
+    "custo": "Cerca de 17 Divines no mínimo, 40 ou mais na prática",
+    "risco": "Só 1 em 3 bases passa da segunda etapa",
+    "imagem": [
+      "extravagant-crossbow-grande.webp",
+      151,
+      310
+    ],
+    "item": "Extravagant Crossbow",
+    "nota": "Resultado no simulador do vídeo",
+    "mods": [
+      "118–156 e 115–182 de dano de Fire",
+      "129% increased Elemental Damage with Attacks",
+      "25% chance to double Projectiles",
+      "52% increased Ignite Magnitude"
+    ],
+    "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "maca-thorns-marauding-mace",
+    "grupo": "Armas",
+    "menu": "Maça de uma mão para Thorns",
+    "icone": [
+      "marauding-mace.webp",
+      26,
+      40
+    ],
+    "titulo": "Craft de maça de uma mão para Thorns",
+    "resumo": "Uma Marauding Mace rápida que quebra Armour, para builds de Thorns. São seis etapas baratas, e o mod principal só aparece no fim.",
+    "chamada": "Marauding Mace rápida que quebra Armour, para builds de Thorns. Barata e fácil de repetir.",
+    "autor": "shayd",
+    "video": "https://maxroll.gg/poe2/build-guides/thorns-ritualist",
+    "fonte": "Maxroll",
+    "custo": "Cerca de 2,7 Divines por tentativa, sem a base",
+    "risco": "Se o mod não aparecer, você recomeça do zero",
+    "imagem": [
+      "marauding-mace-grande.webp",
+      202,
+      310
+    ],
+    "item": "Marauding Mace",
+    "nota": "Guia atualizado em 23/12",
+    "mods": [
+      "26–28% increased Attack Speed",
+      "Break Armour equal to 2–4% of Physical Damage dealt",
+      "15–20% of Damage as Extra Physical"
+    ],
+    "atualizado": "25/12/2026"
+  },
+  {
     "slug": "slipstrike-vest-evasion",
     "grupo": "Armaduras",
     "menu": "Peitoral com 3.000 de Evasion",
@@ -184,6 +246,100 @@
       "Cold +44%, Chaos +25%, Intelligence +32"
     ],
     "autor": "ChibaTTV",
+    "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "luvas-2-projectile",
+    "grupo": "Armaduras",
+    "menu": "Luvas +2 Projectile",
+    "icone": [
+      "secured-wraps.webp",
+      39,
+      40
+    ],
+    "titulo": "Craft de luvas +2 Projectile",
+    "resumo": "Secured Wraps com três prefixos fortes e +2 em Projectile Skills, pelo jeito barato. São nove etapas, e dois sufixos fraturados deixam tentar o +2 quantas vezes quiser.",
+    "chamada": "Secured Wraps com três prefixos fortes e +2 em Projectile Skills. Cada tentativa do +2 custa cerca de 6 Chaos.",
+    "autor": "XTheFarmerX",
+    "video": "https://youtu.be/nMAnCiIoKEo",
+    "custo": "Cerca de 25 Divines em média, sem a base",
+    "risco": "O número de tentativas até o +2 é sorte",
+    "imagem": [
+      "secured-wraps-grande.webp",
+      296,
+      303
+    ],
+    "item": "Secured Wraps",
+    "nota": "Vendida por 98 Divines no vídeo",
+    "mods": [
+      "+2 to Level of all Projectile Skills",
+      "40% increased Projectile Damage",
+      "Adds 29 to 38 Fire damage to Attacks",
+      "Adds 24 to 32 Cold damage to Attacks"
+    ],
+    "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "elmo-500-energy-shield",
+    "grupo": "Armaduras",
+    "menu": "Elmo com 500 de Energy Shield",
+    "icone": [
+      "ancestral-tiara.webp",
+      36,
+      40
+    ],
+    "titulo": "Craft de elmo com 500 de Energy Shield",
+    "resumo": "Uma Ancestral Tiara com 497 de Energy Shield e duas resistências, feita para Ice Shot Deadeye. São seis etapas simples, com pouca coisa para dar errado.",
+    "chamada": "Ancestral Tiara com 497 de Energy Shield e duas resistências. Curto, barato e bom para começar.",
+    "autor": "soul_gaming",
+    "video": "https://youtu.be/Y9gX-ycu8A8",
+    "custo": "Cerca de 7 Divines, com a base",
+    "risco": "Só o terceiro prefixo e dois sufixos são sorte",
+    "imagem": [
+      "ancestral-tiara-grande.webp",
+      275,
+      302
+    ],
+    "item": "Ancestral Tiara",
+    "nota": "497 de Energy Shield no fim do vídeo",
+    "mods": [
+      "+71 to maximum Energy Shield",
+      "79% increased Energy Shield",
+      "Fire +32%, Cold +36%",
+      "+29 to Intelligence, +32 to maximum Mana"
+    ],
+    "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "robe-heart-of-ice",
+    "grupo": "Armaduras",
+    "menu": "Robe com Heart of Ice",
+    "icone": [
+      "vile-robe.webp",
+      27,
+      40
+    ],
+    "titulo": "Craft de robe com Heart of Ice",
+    "resumo": "Uma robe de Energy Shield e Spirit que dá a skill Heart of Ice, para magias de gelo. São sete etapas baratas de repetir, mas a skill é rara.",
+    "chamada": "Robe de Energy Shield e Spirit que dá a skill Heart of Ice, para magias de gelo. A skill é rara.",
+    "autor": "animeprincess, com método de xshiroo",
+    "video": "https://mobalytics.gg/poe-2/guides/cold-spellcaster-es-body-armour-heart-of-ice-crafting-guide",
+    "fonte": "Mobalytics",
+    "custo": "Cerca de 2,6 Divines por tentativa, mais 5 para terminar",
+    "risco": "Há relatos de mais de 25 tentativas sem acertar",
+    "imagem": [
+      "vile-robe-grande.webp",
+      191,
+      290
+    ],
+    "item": "Vile Robe",
+    "nota": "Guia atualizado em 22/12",
+    "mods": [
+      "Grants Skill: Heart of Ice",
+      "+48 to Spirit",
+      "68–79% increased Energy Shield",
+      "+81–90 to maximum Energy Shield"
+    ],
     "atualizado": "25/12/2026"
   },
   {

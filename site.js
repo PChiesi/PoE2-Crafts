@@ -16,3 +16,7 @@ document.querySelectorAll('.regua').forEach(function (regua) {
 document.querySelectorAll('#menu a[href^="#"]').forEach(function (a) {
   a.addEventListener('click', function () { var m = document.getElementById('menu'); if (m.matches(':popover-open')) m.hidePopover(); });
 });
+
+// Com muitos crafts o menu rola: deixa o craft aberto e os atalhos dele à vista
+const lateral = document.querySelector("#menu"), aberto = lateral.querySelector("li > [aria-current]");
+if (aberto) lateral.scrollTop += aberto.getBoundingClientRect().top - lateral.getBoundingClientRect().top - lateral.clientHeight / 3;
