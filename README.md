@@ -24,6 +24,11 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | Robe com Heart of Ice | animeprincess, com método de xshiroo | https://mobalytics.gg/poe-2/guides/cold-spellcaster-es-body-armour-heart-of-ice-crafting-guide |
 | Amuleto +4 com Spirit | Diztoh | https://youtu.be/iCCO2VUEHgQ |
 | Amuleto +3 com Spirit | Diztoh | https://youtu.be/dMXYtfgida8 |
+| Joia de Energy Shield | PaintMasterPoE | https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide |
+| Joia de minions | LilBotQ | https://youtu.be/l5E0ZKaFCq0 |
+| Emerald para projétil | Seoks | https://youtu.be/S9RnW1BcA5A |
+| Joias com Putrefaction | Unstoppablebtw | https://youtu.be/3AkQuaW7U4k |
+| Time-Lost Sapphire | Zen_M | https://youtu.be/IKC9DquM7GM |
 | Anel com Item Rarity | Fre drik | https://youtu.be/jxR1-YrligI |
 
 Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as imagens dos itens pertencem à Grinding Gear Games. As fontes Alegreya usam a licença SIL OFL (veja `fontes/`).

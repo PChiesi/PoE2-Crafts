@@ -344,7 +344,7 @@
   },
   {
     "slug": "amuleto-4-spirit",
-    "grupo": "Anéis, amuletos e joias",
+    "grupo": "Anéis e amuletos",
     "menu": "Amuleto +4 com Spirit",
     "icone": [
       "gold-amulet.webp",
@@ -375,7 +375,7 @@
   },
   {
     "slug": "amuleto-3-spirit",
-    "grupo": "Anéis, amuletos e joias",
+    "grupo": "Anéis e amuletos",
     "menu": "Amuleto +3 com Spirit",
     "icone": [
       "gold-amulet.webp",
@@ -405,38 +405,6 @@
     "atualizado": "25/12/2026"
   },
   {
-    "slug": "joias-fubgun",
-    "grupo": "Anéis, amuletos e joias",
-    "menu": "Joias da build do Fubgun",
-    "icone": [
-      "sapphire.webp",
-      40,
-      40
-    ],
-    "titulo": "Craft das joias da build do Fubgun",
-    "resumo": "Sapphire, Emerald e Ruby com bônus que se ativam quando as três cores estão na árvore: Exposure, Blind e Debilitate. É o craft mais simples do site, com uma decisão de 50% em cada joia.",
-    "chamada": "Sapphire, Emerald e Ruby com Exposure, Blind e Debilitate. O craft mais simples do site.",
-    "video": "https://youtu.be/-fKY1DVyGlM",
-    "custo": "Cerca de 4 a 15 Divines por joia",
-    "risco": "50% de chance de perder o sufixo bom",
-    "imagem": [
-      "sapphire.webp",
-      112,
-      112
-    ],
-    "item": "Sapphire",
-    "nota": "A primeira das três joias",
-    "mods": [
-      "20% increased maximum Energy Shield",
-      "11% increased Elemental Damage",
-      "Recover 2% of maximum Mana on Kill",
-      "Inflict Elemental Exposure on Hit"
-    ],
-    "autor": "ChibaTTV",
-    "atualizado": "25/12/2026",
-    "etapas": "3 na Sapphire, 2 na Emerald e 3 na Ruby"
-  },
-  {
     "slug": "anel-item-rarity",
     "titulo": "Craft de anel com Item Rarity",
     "resumo": "Um anel raro de ataque com dano fixo, resistências e Item Rarity, feito a partir de uma base mágica barata. São seis etapas, e dá para parar na terceira se o anel não prometer.",
@@ -457,12 +425,199 @@
       "17% increased Rarity of Items found (T1)"
     ],
     "atualizado": "25/12/2026",
-    "grupo": "Anéis, amuletos e joias",
+    "grupo": "Anéis e amuletos",
     "menu": "Anel com Item Rarity",
     "icone": [
       "gold-ring.png",
       40,
       40
     ]
+  },
+  {
+    "slug": "joia-energy-shield",
+    "grupo": "Joias",
+    "menu": "Joia de Energy Shield",
+    "icone": [
+      "sapphire.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft de joia com Energy Shield",
+    "resumo": "Uma Sapphire com dois sufixos bons recebe Energy Shield garantido no lugar de um prefixo ruim. São duas etapas, e o material custa menos de 1 Exalted.",
+    "chamada": "Sapphire quase pronta que troca um prefixo ruim por Energy Shield. Duas etapas.",
+    "autor": "PaintMasterPoE",
+    "video": "https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide",
+    "custo": "Até 1 Divine, quase tudo na base",
+    "risco": "50% de chance de sair o prefixo bom",
+    "imagem": [
+      "sapphire.webp",
+      112,
+      112
+    ],
+    "item": "Sapphire",
+    "nota": "Exemplo com valores da 1.0",
+    "mods": [
+      "13% faster start of Energy Shield Recharge",
+      "16% increased maximum Energy Shield",
+      "16% increased Critical Damage Bonus",
+      "Recover 2% of maximum Mana on Kill"
+    ],
+    "atualizado": "26/12/2026",
+    "fonte": "Mobalytics"
+  },
+  {
+    "slug": "joia-minions",
+    "grupo": "Joias",
+    "menu": "Joia de minions",
+    "icone": [
+      "sapphire.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft de joia para minions",
+    "resumo": "Uma Sapphire com três mods bons e um sufixo ruim, que é trocado com um Omen e um Cranium. O mesmo método serve para qualquer joia rara.",
+    "chamada": "Sapphire de minions que troca só o sufixo ruim. Serve para qualquer joia rara.",
+    "autor": "LilBotQ",
+    "video": "https://youtu.be/l5E0ZKaFCq0",
+    "custo": "Até 1 Divine, com a base",
+    "risco": "50% de chance de sair o sufixo bom",
+    "imagem": [
+      "sapphire.webp",
+      112,
+      112
+    ],
+    "item": "Sapphire",
+    "nota": "Exemplo com valores da 1.0",
+    "mods": [
+      "Minions deal 11% increased Damage",
+      "15% increased maximum Energy Shield",
+      "Minions have 20% increased Critical Damage Bonus",
+      "Minions have 4% increased Attack and Cast Speed"
+    ],
+    "atualizado": "26/12/2026"
+  },
+  {
+    "slug": "emerald-projetil",
+    "grupo": "Joias",
+    "menu": "Emerald para projétil",
+    "icone": [
+      "emerald.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft de Emerald para projétil",
+    "resumo": "Emeralds mágicas de 1 Exalted com dois mods bons viram raras com Regal e Cranium. Você descarta as ruins antes de gastar o material mais caro.",
+    "chamada": "Emerald mágica barata que vira rara com Regal e Cranium. Boa para arco.",
+    "autor": "Seoks",
+    "video": "https://youtu.be/S9RnW1BcA5A",
+    "custo": "Cerca de 6 Chaos por joia",
+    "risco": "O Regal e a revelação são sorte",
+    "imagem": [
+      "emerald.webp",
+      112,
+      112
+    ],
+    "item": "Emerald",
+    "nota": "Exemplo com valores da 1.0",
+    "mods": [
+      "11% increased Projectile Damage",
+      "10% increased Elemental Damage",
+      "16% increased Critical Damage Bonus",
+      "3% increased Attack Speed"
+    ],
+    "atualizado": "26/12/2026"
+  },
+  {
+    "slug": "joias-putrefaction",
+    "grupo": "Joias",
+    "menu": "Joias com Putrefaction",
+    "icone": [
+      "omen-of-putrefaction.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft de joias com Omen of Putrefaction",
+    "resumo": "Qualquer Sapphire ou Emerald barata é refeita do zero, com três opções de mod em cada linha. É o caminho para gastar pouco por joia e tentar várias vezes.",
+    "chamada": "Sapphire ou Emerald barata refeita do zero, com três opções por mod.",
+    "autor": "Unstoppablebtw",
+    "video": "https://youtu.be/3AkQuaW7U4k",
+    "custo": "Cerca de 6 Chaos por joia",
+    "risco": "A maioria sai sem valor, e a joia fica corrompida",
+    "imagem": [
+      "sapphire.webp",
+      112,
+      112
+    ],
+    "item": "Sapphire",
+    "nota": "Exemplo com valores da 1.0",
+    "mods": [
+      "12% increased Spell Damage",
+      "17% increased maximum Energy Shield",
+      "17% increased Critical Damage Bonus",
+      "4% increased Cast Speed"
+    ],
+    "atualizado": "26/12/2026"
+  },
+  {
+    "slug": "time-lost-sapphire-raio",
+    "grupo": "Joias",
+    "menu": "Time-Lost Sapphire",
+    "icone": [
+      "time-lost-sapphire.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft de Time-Lost Sapphire com raio Large",
+    "resumo": "Uma joia que melhora os passivos ao redor, com dois sufixos de crítico e raio Large garantido. É a mais longa das cinco, com cinco etapas simples.",
+    "chamada": "Joia que melhora os passivos ao redor, com crítico para você ou para os minions.",
+    "autor": "Zen_M",
+    "video": "https://youtu.be/IKC9DquM7GM",
+    "custo": "Até 1 Divine por tentativa",
+    "risco": "O segundo sufixo leva de duas a três tentativas",
+    "imagem": [
+      "time-lost-sapphire.webp",
+      112,
+      112
+    ],
+    "item": "Time-Lost Sapphire",
+    "nota": "Exemplo com valores da 1.0",
+    "mods": [
+      "Upgrades Radius to Large",
+      "Minions have 11% increased Critical Damage Bonus",
+      "Minions have 8% increased Critical Hit Chance"
+    ],
+    "atualizado": "26/12/2026"
+  },
+  {
+    "slug": "joias-fubgun",
+    "grupo": "Joias",
+    "menu": "Joias da build do Fubgun",
+    "icone": [
+      "sapphire.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft das joias da build do Fubgun",
+    "resumo": "Sapphire, Emerald e Ruby com bônus que se ativam quando as três cores estão na árvore: Exposure, Blind e Debilitate. É um craft curto, com uma decisão de 50% em cada joia.",
+    "chamada": "Sapphire, Emerald e Ruby com Exposure, Blind e Debilitate. Um craft curto e simples.",
+    "video": "https://youtu.be/-fKY1DVyGlM",
+    "custo": "Cerca de 4 a 15 Divines por joia",
+    "risco": "50% de chance de perder o sufixo bom",
+    "imagem": [
+      "sapphire.webp",
+      112,
+      112
+    ],
+    "item": "Sapphire",
+    "nota": "A primeira das três joias",
+    "mods": [
+      "20% increased maximum Energy Shield",
+      "11% increased Elemental Damage",
+      "Recover 2% of maximum Mana on Kill",
+      "Inflict Elemental Exposure on Hit"
+    ],
+    "autor": "ChibaTTV",
+    "atualizado": "25/12/2026",
+    "etapas": "3 na Sapphire, 2 na Emerald e 3 na Ruby"
   }
 ]
