@@ -11,6 +11,8 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | Craft | Autor | Fonte |
 | --- | --- | --- |
 | Wand para caster | ChibaTTV | https://youtu.be/Gyu-fHR8u8w |
+| Adaga física | Diztoh | https://youtu.be/nzqnuB6cTZo |
+| Sceptre de minions | ELITE_LEGIONS | https://youtu.be/A1UQJ8gNCVA |
 | Slipstrike Vest com Evasion | ChibaTTV | https://youtu.be/giriVDMU3eY |
 | Vile Robe com Energy Shield | ChibaTTV | https://youtu.be/WAHMnu37mkg |
 | Joias da build do Fubgun | ChibaTTV | https://youtu.be/-fKY1DVyGlM |

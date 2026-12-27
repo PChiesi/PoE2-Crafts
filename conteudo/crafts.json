@@ -186,6 +186,69 @@
     "atualizado": "25/12/2026"
   },
   {
+    "slug": "adaga-fisica",
+    "grupo": "Armas",
+    "menu": "Adaga física",
+    "icone": [
+      "spectral-kris.webp",
+      12,
+      40
+    ],
+    "titulo": "Craft de adaga com quase 800 de DPS físico",
+    "resumo": "Uma Spectral Kris com três prefixos de dano físico, Attack Speed e +2 em Attack Skills. São nove etapas, com um gasto alto e difícil de prever no fim.",
+    "chamada": "Spectral Kris com três prefixos físicos, Attack Speed e +2 em Attack Skills. Craft caro.",
+    "autor": "Diztoh",
+    "video": "https://youtu.be/nzqnuB6cTZo",
+    "custo": "Cerca de 50 Divines, e pode passar muito disso",
+    "risco": "Fraturar é 25%, e o Attack Speed leva várias tentativas",
+    "imagem": [
+      "spectral-kris-grande.webp",
+      88,
+      300
+    ],
+    "item": "Spectral Kris",
+    "nota": "794 de DPS físico no fim do vídeo",
+    "mods": [
+      "167% increased Physical Damage",
+      "71% increased Physical Damage",
+      "Adds 31 to 52 Physical Damage",
+      "22% increased Attack Speed",
+      "+2 to Level of all Attack Skills"
+    ],
+    "atualizado": "27/12/2026"
+  },
+  {
+    "slug": "sceptre-minions",
+    "grupo": "Armas",
+    "menu": "Sceptre de minions",
+    "icone": [
+      "rattling-sceptre.webp",
+      26,
+      40
+    ],
+    "titulo": "Craft de sceptre de minions para a campanha",
+    "resumo": "Um Rattling Sceptre com +3 em Minion Skills para usar no nível 21. São seis etapas com Forgemarks, e o material custa cerca de 30 Exalted.",
+    "chamada": "Rattling Sceptre com +3 em Minion Skills no nível 21. Barato e bom para aprender Forgemarks.",
+    "autor": "ELITE_LEGIONS",
+    "video": "https://youtu.be/A1UQJ8gNCVA",
+    "custo": "Cerca de 30 Exalted, sem a base",
+    "risco": "Quatro dos seis mods saem ao acaso, uma vez só",
+    "imagem": [
+      "rattling-sceptre-grande.webp",
+      156,
+      238
+    ],
+    "item": "Rattling Sceptre",
+    "nota": "138 de Spirit no fim do vídeo",
+    "mods": [
+      "+3 to Level of all Minion Skills",
+      "Allies in your Presence deal 49% increased Damage",
+      "38% increased Spirit",
+      "Minions have 23% increased maximum Life"
+    ],
+    "atualizado": "27/12/2026"
+  },
+  {
     "slug": "slipstrike-vest-evasion",
     "grupo": "Armaduras",
     "menu": "Peitoral com 3.000 de Evasion",
