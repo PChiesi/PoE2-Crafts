@@ -46,6 +46,32 @@ header{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px)
 .item b{font:700 24px "Alegreya SC",serif;display:block}
 .item span{display:block}.item .g{color:var(--ink)}
 
+/* Chance de sucesso. As faixas (25% e 60%) são as mesmas da função faixa() do gerar.py. */
+.baixa{--cor:#ff7a6b}.media{--cor:#f7cf57}.alta{--cor:#62d891}
+.barra{position:relative;height:16px;border-radius:8px;background:linear-gradient(90deg,#e0453a 0 8%,#f0a63c 25%,#f2d04e 42%,#7fce5f 62%,#2fae66 100%)}
+.barra::before{content:"";position:absolute;inset:0 0 0 var(--p);border-radius:0 8px 8px 0;background:#110f30c7}
+.barra i{position:absolute;top:50%;left:clamp(5px,var(--p),100% - 5px);width:10px;height:30px;border-radius:5px;background:#fff;box-shadow:0 0 0 3px var(--deep);transform:translate(-50%,-50%)}
+.chance{margin-top:24px;max-width:560px}
+.chance p{display:flex;align-items:center;gap:16px;margin:0 0 18px;line-height:1.3}
+.chance p b{flex:none;font:700 76px/.85 "Alegreya SC",serif;font-variant-numeric:lining-nums;color:var(--cor);white-space:nowrap}
+.chance strong{display:block;font-size:23px}
+.chance ul{display:grid;grid-template-columns:25fr 35fr 40fr;list-style:none;margin:12px 0 0;padding:0;font-size:16px;color:#c9c6e6}
+.chance li+li{border-left:1px solid var(--line);padding-left:8px}
+.baixa li:nth-child(1),.media li:nth-child(2),.alta li:nth-child(3){color:var(--cor);font-weight:700}
+.mini{margin:0 0 14px}
+.mini p{display:block;margin:0 0 8px;font-size:17px}
+.linha .mini p{margin-top:0}
+.mini p b{font-size:28px;line-height:1;margin-right:4px}
+.mini .barra{height:8px}.mini .barra i{width:6px;height:18px;left:clamp(3px,var(--p),100% - 3px);box-shadow:0 0 0 2px var(--bg)}
+.conta{list-style:none;margin:22px 0 0;padding:0}
+.conta li{display:grid;grid-template-columns:1fr 96px 220px;gap:6px 24px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.conta h3{font-size:22px}.conta p{margin-top:4px;font-size:17px;color:#c9c6e6}
+.conta b{font:700 34px/1 "Alegreya SC",serif;font-variant-numeric:lining-nums;color:var(--cor);text-align:right}
+.conta .barra{height:10px}.conta .barra i{width:7px;height:20px;box-shadow:0 0 0 2px var(--bg)}
+.total{border-top:1px solid var(--line);margin:0;padding:16px 0 8px;max-width:none;font-size:21px;font-variant-numeric:tabular-nums}
+.total b{font:700 34px/1 "Alegreya SC",serif;font-variant-numeric:lining-nums;color:var(--cor)}
+.fonte{font-size:16px;color:#c9c6e6}
+
 /* Buscas no trade */
 .s{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 32px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
 .s p{margin-top:4px}
@@ -127,7 +153,7 @@ dt{color:var(--blue)}dd{margin:0}
 .regua input{display:block;width:100%;height:44px;margin:0;accent-color:var(--gold);cursor:pointer}
 .regua output{font-weight:700;color:var(--gold)}
 
-@media(max-width:1100px){.linha.larga{grid-template-columns:180px 1fr}.linha{grid-template-columns:92px 1fr}.linha dl{grid-column:2}.craft{grid-template-columns:1fr}}
+@media(max-width:1100px){.linha.larga{grid-template-columns:180px 1fr}.linha{grid-template-columns:92px 1fr}.linha>:nth-child(3){grid-column:2}.craft{grid-template-columns:1fr}}
 @media(max-width:860px){
 body{display:block}section{scroll-margin-top:64px}
 .topo{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;background:var(--deep);border-bottom:1px solid var(--line);padding:6px 16px}
@@ -135,5 +161,5 @@ body{display:block}section{scroll-margin-top:64px}
 .topo button{font:700 18px "Alegreya Sans",sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--gold);color:#1a1433;cursor:pointer}
 #menu{display:none;position:fixed;inset:0 auto 0 0;width:min(320px,86vw);height:100dvh}
 #menu:popover-open{display:block}#menu::backdrop{background:#0009}}
-@media(max-width:600px){.linha.larga{grid-template-columns:1fr}.linha.larga .foto{justify-items:start}table{font-size:16px}.p img{max-width:32px;max-height:32px}.linha{grid-template-columns:64px 1fr;gap:10px 16px}.foto img{max-height:92px}.linha dl{grid-column:1/-1}}
+@media(max-width:600px){.linha.larga{grid-template-columns:1fr}.linha.larga .foto{justify-items:start}table{font-size:16px}.p img{max-width:32px;max-height:32px}.linha{grid-template-columns:64px 1fr;gap:10px 16px}.foto img{max-height:92px}.linha>:nth-child(3){grid-column:1/-1}.chance p b{font-size:62px}.mini p b{font-size:28px}.conta li{grid-template-columns:1fr auto;gap:10px 16px}.conta .barra{grid-column:1/-1;margin:6px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

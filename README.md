@@ -48,7 +48,8 @@ Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as image
 1. Crie `conteudo/<slug>.html` com as buscas, as etapas e os custos, no formato dos que já existem.
 2. Coloque os ícones em `img/`.
 3. Descreva o craft em `conteudo/crafts.json`, com o autor e o link da fonte em `video`. Se a fonte for um guia em texto, preencha também `fonte` com o nome do site, como `Maxroll`. O campo `grupo` diz em que parte do menu lateral ele aparece, e `"destaque": true` escolhe o craft da régua da página inicial.
-4. Rode `python3 gerar.py` e suba o resultado. Não edite os `index.html` à mão.
+4. Preencha `chance` no mesmo arquivo. Em `sorte`, liste só as etapas que dependem de sorte, cada uma com `etapa` (número), `texto`, `pct`, `conta` (de onde vem o número), `falha` (`repete` se dá para tentar de novo na mesma peça, `perde` se não dá) e, se for o caso, `estimativa: true`. Use a quantidade de material da tabela de custo. O total é multiplicado pelo `gerar.py`: vermelho abaixo de 25%, amarelo até 59% e verde a partir de 60%.
+5. Rode `python3 gerar.py` e suba o resultado. Não edite os `index.html` à mão.
 
 ## Adicionar um farm
 

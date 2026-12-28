@@ -28,7 +28,27 @@
       "dueling-wand.webp",
       13,
       40
-    ]
+    ],
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "Fraturar o Curse Magnitudes",
+          "pct": 68,
+          "conta": "25% por Fracturing Orb, em quatro Wands",
+          "falha": "perde"
+        },
+        {
+          "etapa": 3,
+          "texto": "Tirar o +4 de Cold ou Lightning no Chaos",
+          "pct": 63,
+          "conta": "69 Chaos, tratados como a média, porque o peso desse mod não é público",
+          "falha": "repete",
+          "estimativa": true
+        }
+      ],
+      "nota": "Depois do +4, as duas Alloys são garantidas. Os mods das etapas 8 e 9 são bônus e ficam fora da conta."
+    }
   },
   {
     "slug": "espada-uma-mao",
@@ -59,7 +79,43 @@
       "44% increased Critical Hit Chance"
     ],
     "autor": "Diztoh",
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "Juntar dois prefixos físicos altos",
+          "pct": 63,
+          "conta": "Gastando a média de orbs. O vídeo não diz quantos foram",
+          "falha": "repete",
+          "estimativa": true
+        },
+        {
+          "etapa": 5,
+          "texto": "Achar a porcentagem de dano físico no Well of Souls",
+          "pct": 21,
+          "conta": "Duas revelações, cada uma com Abyssal Echoes",
+          "falha": "repete",
+          "estimativa": true
+        },
+        {
+          "etapa": 6,
+          "texto": "Tirar Critical Hit Chance ou Attack Speed, T3 ou melhor",
+          "pct": 55,
+          "conta": "10 tentativas de cerca de 8% cada",
+          "falha": "repete",
+          "estimativa": true
+        },
+        {
+          "etapa": 7,
+          "texto": "A Essence não levar o crítico",
+          "pct": 50,
+          "conta": "Ela tira um dos dois sufixos soltos",
+          "falha": "repete"
+        }
+      ],
+      "nota": "O +4 já vem fraturado na base e não corre risco. Com mais Divines dá para insistir em cada etapa, e foi o que Diztoh fez."
+    }
   },
   {
     "slug": "espada-duas-maos",
@@ -90,7 +146,35 @@
       "+18 to Maximum Rage"
     ],
     "autor": "Diztoh",
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 7,
+          "texto": "Revelar um prefixo de dano que ajude",
+          "pct": 66,
+          "conta": "Três opções no Well of Souls. Conta o híbrido físico e o dano elemental fixo alto",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 9,
+          "texto": "Sair um dos dois melhores efeitos da Bloodmark",
+          "pct": 50,
+          "conta": "Dois de quatro efeitos, com chance igual",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 10,
+          "texto": "Melhorar os valores com Divine",
+          "pct": 75,
+          "conta": "2 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "falha": "repete"
+        }
+      ],
+      "nota": "O dano físico fixo e o +3 são garantidos. O terceiro soquete da etapa 11 é opcional e fica fora da conta."
+    }
   },
   {
     "slug": "maca-duas-maos",
@@ -121,7 +205,41 @@
       "21% increased Attack Speed"
     ],
     "autor": "Diztoh",
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "Tirar o híbrido físico com Accuracy",
+          "pct": 19,
+          "conta": "Quatro Transmutations de cerca de 5% cada, em qualquer tier",
+          "falha": "repete"
+        },
+        {
+          "etapa": 4,
+          "texto": "Aparecer o dano físico do Kurgal",
+          "pct": 33,
+          "conta": "O Omen garante um prefixo de Kurgal, e são três",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 6,
+          "texto": "A Essence não levar o melhor sufixo",
+          "pct": 67,
+          "conta": "Ela tira um de três sufixos",
+          "falha": "perde"
+        },
+        {
+          "etapa": 7,
+          "texto": "Melhorar os valores com Divine",
+          "pct": 94,
+          "conta": "4 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "falha": "repete"
+        }
+      ],
+      "nota": "Comprando a base mágica já com o híbrido, a primeira linha some e a chance sobe para cerca de 21%."
+    }
   },
   {
     "slug": "crossbow-incendiary-shot",
@@ -152,7 +270,41 @@
       "25% chance to double Projectiles",
       "52% increased Ignite Magnitude"
     ],
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "A marca virar chance de dobrar projéteis",
+          "pct": 33,
+          "conta": "Um de três efeitos, com chance igual",
+          "falha": "perde"
+        },
+        {
+          "etapa": 3,
+          "texto": "Achar o primeiro prefixo no T2 ou melhor",
+          "pct": 65,
+          "conta": "10 tentativas de cerca de 10% cada",
+          "falha": "repete"
+        },
+        {
+          "etapa": 4,
+          "texto": "Sair o segundo prefixo de dano",
+          "pct": 47,
+          "conta": "No Regal ou, se ele cair em sufixo, no Perfect Exalted",
+          "falha": "perde"
+        },
+        {
+          "etapa": 7,
+          "texto": "Revelar um terceiro prefixo de dano",
+          "pct": 82,
+          "conta": "Ancient Jawbone com Abyssal Echoes, ou seja, seis opções",
+          "falha": "repete",
+          "estimativa": true
+        }
+      ],
+      "nota": "A conta é de uma base só. Com três bases, a primeira linha sobe de 33% para 70%."
+    }
   },
   {
     "slug": "maca-thorns-marauding-mace",
@@ -183,7 +335,20 @@
       "Break Armour equal to 2–4% of Physical Damage dealt",
       "15–20% of Damage as Extra Physical"
     ],
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 6,
+          "texto": "Revelar o Break Armour",
+          "pct": 44,
+          "conta": "Um de quatro mods de Amanamu, com duas chances por causa do Abyssal Echoes",
+          "falha": "perde",
+          "estimativa": true
+        }
+      ],
+      "nota": "Todas as outras etapas são garantidas. Sem o Abyssal Echoes, a chance cai para 25%."
+    }
   },
   {
     "slug": "adaga-fisica",
@@ -215,7 +380,41 @@
       "22% increased Attack Speed",
       "+2 to Level of all Attack Skills"
     ],
-    "atualizado": "27/12/2026"
+    "atualizado": "27/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 3,
+          "texto": "Fraturar o dano físico",
+          "pct": 68,
+          "conta": "25% por Fracturing Orb, em quatro bases",
+          "falha": "perde"
+        },
+        {
+          "etapa": 4,
+          "texto": "Tirar um prefixo físico T1 ou T2 no Chaos",
+          "pct": 22,
+          "conta": "20 Greater Chaos de cerca de 1,3% cada",
+          "falha": "repete"
+        },
+        {
+          "etapa": 5,
+          "texto": "O Perfect Exalted trazer o dano físico fixo",
+          "pct": 13,
+          "conta": "Um orb. É a parte que Diztoh chama de muita sorte",
+          "falha": "repete"
+        },
+        {
+          "etapa": 8,
+          "texto": "Revelar Attack Speed no T3 ou melhor",
+          "pct": 19,
+          "conta": "Três revelações com Abyssal Echoes",
+          "falha": "repete",
+          "estimativa": true
+        }
+      ],
+      "nota": "Este número é para os 52 Divines da tabela de custo. Só a primeira linha perde a base. As outras dá para repetir, e é por isso que o custo real passa muito disso."
+    }
   },
   {
     "slug": "adagas-ornate-plate",
@@ -247,7 +446,34 @@
       "+2 to Level of all Attack Skills",
       "+9 to Maximum Darkness"
     ],
-    "atualizado": "28/12/2026"
+    "atualizado": "28/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 5,
+          "texto": "Revelar o híbrido de dano físico",
+          "pct": 36,
+          "conta": "Ancient Jawbone com Abyssal Echoes, ou seja, seis opções",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 8,
+          "texto": "Sair Toxic Pustule ou Engulf in Darkness",
+          "pct": 50,
+          "conta": "Dois de quatro efeitos da Bloodmark",
+          "falha": "perde"
+        },
+        {
+          "etapa": 9,
+          "texto": "Melhorar os valores com Divine",
+          "pct": 98,
+          "conta": "6 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "falha": "repete"
+        }
+      ],
+      "nota": "O dano físico fixo e o +2 são garantidos. Na versão econômica, com só três opções e sem Divines, a chance fica perto de 13%."
+    }
   },
   {
     "slug": "sceptre-minions",
@@ -278,7 +504,19 @@
       "38% increased Spirit",
       "Minions have 23% increased maximum Life"
     ],
-    "atualizado": "27/12/2026"
+    "atualizado": "27/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 6,
+          "texto": "Sair pelo menos um mod útil para minions",
+          "pct": 89,
+          "conta": "Quatro marcas ao acaso: Spirit, ou vida, velocidade, crítico e resistência",
+          "falha": "perde"
+        }
+      ],
+      "nota": "O +3 em Minion Skills e o dano dos aliados sobem com certeza. A sorte só decide os outros quatro mods."
+    }
   },
   {
     "slug": "slipstrike-vest-evasion",
@@ -310,7 +548,50 @@
     ],
     "autor": "ChibaTTV",
     "atualizado": "25/12/2026",
-    "destaque": true
+    "destaque": true,
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "O Regal trazer um mod que preste",
+          "pct": 52,
+          "conta": "Resistência, vida ou Evasion",
+          "falha": "perde"
+        },
+        {
+          "etapa": 7,
+          "texto": "Revelar um prefixo alto de Evasion",
+          "pct": 92,
+          "conta": "Ancient Rib com Abyssal Echoes, ou seja, seis opções",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 6,
+          "texto": "A marca do prefixo virar Evasion ou vida",
+          "pct": 78,
+          "conta": "Uma marca no Reforging Bench",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 6,
+          "texto": "O último sufixo sair resistência",
+          "pct": 49,
+          "conta": "Duas chances: o Perfect Exalted e a marca",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 8,
+          "texto": "Melhorar os valores com Divine",
+          "pct": 88,
+          "conta": "3 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "falha": "repete"
+        }
+      ],
+      "nota": "A conta pede os seis mods bons. Uma peça com cinco ainda serve para usar, só vale menos."
+    }
   },
   {
     "slug": "vile-robe-energy-shield",
@@ -341,7 +622,41 @@
       "Cold +44%, Chaos +25%, Intelligence +32"
     ],
     "autor": "ChibaTTV",
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 4,
+          "texto": "Sair pelo menos um sufixo bom",
+          "pct": 68,
+          "conta": "Dois sufixos. Conta resistência e Intelligence",
+          "falha": "perde"
+        },
+        {
+          "etapa": 5,
+          "texto": "Revelar um prefixo alto de Energy Shield",
+          "pct": 98,
+          "conta": "Ancient Rib com Abyssal Echoes, ou seja, seis opções",
+          "falha": "perde"
+        },
+        {
+          "etapa": 6,
+          "texto": "A marca virar vida ou Energy Shield",
+          "pct": 61,
+          "conta": "Uma marca no Reforging Bench",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 7,
+          "texto": "Melhorar os valores com Divine",
+          "pct": 75,
+          "conta": "2 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "falha": "repete"
+        }
+      ],
+      "nota": "Acertar aqui é ter uma Robe boa de usar. Vender com lucro é mais difícil, como mostra a parte de custo."
+    }
   },
   {
     "slug": "luvas-2-projectile",
@@ -372,7 +687,36 @@
       "Adds 29 to 38 Fire damage to Attacks",
       "Adds 24 to 32 Cold damage to Attacks"
     ],
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 6,
+          "texto": "Achar o segundo prefixo de dano no Chaos",
+          "pct": 95,
+          "conta": "50 Chaos de cerca de 6% cada",
+          "falha": "repete",
+          "estimativa": true
+        },
+        {
+          "etapa": 6,
+          "texto": "Achar o terceiro prefixo no Perfect Exalted",
+          "pct": 74,
+          "conta": "Três tentativas de 36% cada",
+          "falha": "repete",
+          "estimativa": true
+        },
+        {
+          "etapa": 9,
+          "texto": "Revelar o +2 em Projectile Skills",
+          "pct": 63,
+          "conta": "55 tentativas, a média que XTheFarmerX calculou",
+          "falha": "repete",
+          "estimativa": true
+        }
+      ],
+      "nota": "Nenhuma dessas etapas estraga a luva. Quem continua tentando chega lá, só que gastando mais. A fratura não entra porque qualquer resultado dá para aproveitar."
+    }
   },
   {
     "slug": "elmo-500-energy-shield",
@@ -403,7 +747,26 @@
       "Fire +32%, Cold +36%",
       "+29 to Intelligence, +32 to maximum Mana"
     ],
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 4,
+          "texto": "Revelar o híbrido de Energy Shield",
+          "pct": 92,
+          "conta": "Ancient Rib com Abyssal Echoes, ou seja, seis opções",
+          "falha": "repete"
+        },
+        {
+          "etapa": 5,
+          "texto": "Sair pelo menos um sufixo útil",
+          "pct": 80,
+          "conta": "Dois Greater Exalted. Conta resistência e menos requisito de atributo",
+          "falha": "perde"
+        }
+      ],
+      "nota": "Sem o Abyssal Echoes, a primeira linha cai de 92% para 72%."
+    }
   },
   {
     "slug": "robe-heart-of-ice",
@@ -435,7 +798,27 @@
       "68–79% increased Energy Shield",
       "+81–90 to maximum Energy Shield"
     ],
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 5,
+          "texto": "Sair o Heart of Ice",
+          "pct": 67,
+          "conta": "Um de cinco efeitos, em cinco bases",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 6,
+          "texto": "Revelar um prefixo alto de Energy Shield",
+          "pct": 93,
+          "conta": "Ancient Rib com Abyssal Echoes, ou seja, seis opções",
+          "falha": "repete"
+        }
+      ],
+      "nota": "Com uma base só, a chance fica perto de 19%. O jogo não publica o peso dos cinco efeitos, e os relatos de quem errou 8 e 25 vezes indicam que o Heart of Ice pode ser mais raro do que esta conta supõe."
+    }
   },
   {
     "slug": "peitoral-armour",
@@ -467,7 +850,68 @@
       "+49% of Armour also applies to Elemental Damage",
       "+45% to Cold Resistance"
     ],
-    "atualizado": "28/12/2026"
+    "atualizado": "28/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "Tirar o mod principal no T1 nas quatro bases",
+          "pct": 77,
+          "conta": "650 Chaos de cerca de 0,8% cada",
+          "falha": "repete"
+        },
+        {
+          "etapa": 4,
+          "texto": "Fraturar o mod principal",
+          "pct": 68,
+          "conta": "25% por Fracturing Orb, em quatro bases",
+          "falha": "perde"
+        },
+        {
+          "etapa": 5,
+          "texto": "Tirar uma resistência T1",
+          "pct": 94,
+          "conta": "100 Chaos de cerca de 2,7% cada",
+          "falha": "repete"
+        },
+        {
+          "etapa": 6,
+          "texto": "Sair a segunda resistência, T3 ou melhor",
+          "pct": 49,
+          "conta": "Três tentativas de 20% cada",
+          "falha": "repete"
+        },
+        {
+          "etapa": 7,
+          "texto": "Sair pelo menos um prefixo bom",
+          "pct": 98,
+          "conta": "Dois prefixos. Conta Armour e vida",
+          "falha": "repete"
+        },
+        {
+          "etapa": 8,
+          "texto": "O Whittling trazer Armour ou vida em tier alto",
+          "pct": 28,
+          "conta": "Uma tentativa",
+          "falha": "repete"
+        },
+        {
+          "etapa": 9,
+          "texto": "Revelar um último prefixo bom",
+          "pct": 86,
+          "conta": "Três opções no Well of Souls",
+          "falha": "repete"
+        },
+        {
+          "etapa": 10,
+          "texto": "Melhorar os valores com Divine",
+          "pct": 75,
+          "conta": "2 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "falha": "repete"
+        }
+      ],
+      "nota": "Este número é para os 112 Divines da tabela de custo. Só a fratura perde a base. As outras etapas dá para repetir pagando mais."
+    }
   },
   {
     "slug": "amuleto-4-spirit",
@@ -498,7 +942,27 @@
       "Rarity 19% e 10%"
     ],
     "autor": "Diztoh",
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 7,
+          "texto": "Revelar Spirit",
+          "pct": 66,
+          "conta": "Cinco revelações com Abyssal Echoes, a quantidade da tabela de custo",
+          "falha": "repete",
+          "estimativa": true
+        },
+        {
+          "etapa": 9,
+          "texto": "Melhorar os valores com Divine",
+          "pct": 94,
+          "conta": "4 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "falha": "repete"
+        }
+      ],
+      "nota": "O +4 em Melee Skills é garantido pela qualidade de 34%. Só o Spirit depende de sorte."
+    }
   },
   {
     "slug": "amuleto-3-spirit",
@@ -529,7 +993,20 @@
       "+30% to Lightning Resistance"
     ],
     "autor": "Diztoh",
-    "atualizado": "25/12/2026"
+    "atualizado": "25/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 4,
+          "texto": "Revelar Spirit",
+          "pct": 88,
+          "conta": "10 revelações com Abyssal Echoes, a quantidade da tabela de custo",
+          "falha": "repete",
+          "estimativa": true
+        }
+      ],
+      "nota": "O +3 já vem na base, e errar não estraga o amuleto. Sem o Abyssal Echoes, as mesmas 10 tentativas dão 66%."
+    }
   },
   {
     "slug": "anel-item-rarity",
@@ -558,7 +1035,28 @@
       "gold-ring.png",
       40,
       40
-    ]
+    ],
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 4,
+          "texto": "Chegar ao fim com no máximo um mod ruim",
+          "pct": 26,
+          "conta": "Dois Exalted e o osso: 38% de sair resistência, 19% de sair dano no prefixo e 45% na revelação",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 6,
+          "texto": "Terminar com tudo bom depois do Reforge",
+          "pct": 37,
+          "conta": "Às vezes o anel já chega pronto. Nos outros, a marca acerta de 25% a 37%",
+          "falha": "perde",
+          "estimativa": true
+        }
+      ],
+      "nota": "Anel ruim custa pouco: dá para descartar na etapa 3 com cerca de 4 Chaos gastos. É um craft para fazer em quantidade."
+    }
   },
   {
     "slug": "joia-energy-shield",
@@ -590,7 +1088,19 @@
       "Recover 2% of maximum Mana on Kill"
     ],
     "atualizado": "26/12/2026",
-    "fonte": "Mobalytics"
+    "fonte": "Mobalytics",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "Sair o prefixo ruim",
+          "pct": 50,
+          "conta": "O Liquid tira um dos dois prefixos",
+          "falha": "perde"
+        }
+      ],
+      "nota": "O Energy Shield é garantido. Mesmo errando, a joia fica com três mods bons."
+    }
   },
   {
     "slug": "joia-minions",
@@ -621,7 +1131,27 @@
       "Minions have 20% increased Critical Damage Bonus",
       "Minions have 4% increased Attack and Cast Speed"
     ],
-    "atualizado": "26/12/2026"
+    "atualizado": "26/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "Sair o sufixo ruim",
+          "pct": 50,
+          "conta": "O osso tira um dos dois sufixos",
+          "falha": "perde"
+        },
+        {
+          "etapa": 3,
+          "texto": "Revelar um sufixo que ajude minions",
+          "pct": 31,
+          "conta": "Três opções. Conta os sufixos de minions e Mana on Kill, supondo pesos iguais",
+          "falha": "perde",
+          "estimativa": true
+        }
+      ],
+      "nota": "Se você aceitar qualquer sufixo que sirva para outra build, a segunda linha sobe bastante."
+    }
   },
   {
     "slug": "emerald-projetil",
@@ -652,7 +1182,28 @@
       "16% increased Critical Damage Bonus",
       "3% increased Attack Speed"
     ],
-    "atualizado": "26/12/2026"
+    "atualizado": "26/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "O Regal trazer um mod útil",
+          "pct": 29,
+          "conta": "Conta os mods de projétil, ataque, crítico, Shock e dano elemental, supondo pesos iguais",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 4,
+          "texto": "Revelar um quarto mod útil",
+          "pct": 50,
+          "conta": "Três opções no Well of Souls",
+          "falha": "perde",
+          "estimativa": true
+        }
+      ],
+      "nota": "A joia que falha no Regal custou só 1 Chaos, então dá para comprar várias e seguir com as melhores."
+    }
   },
   {
     "slug": "joias-putrefaction",
@@ -683,7 +1234,20 @@
       "17% increased Critical Damage Bonus",
       "4% increased Cast Speed"
     ],
-    "atualizado": "26/12/2026"
+    "atualizado": "26/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 4,
+          "texto": "A joia sair com valor",
+          "pct": 14,
+          "conta": "7 de 50 joias no vídeo, na 0.3",
+          "falha": "perde",
+          "estimativa": true
+        }
+      ],
+      "nota": "É a taxa que o vídeo mostrou, não uma conta de pesos. Em 10 joias, a chance de acertar pelo menos uma é de 78%."
+    }
   },
   {
     "slug": "time-lost-sapphire-raio",
@@ -713,7 +1277,28 @@
       "Minions have 11% increased Critical Damage Bonus",
       "Minions have 8% increased Critical Hit Chance"
     ],
-    "atualizado": "26/12/2026"
+    "atualizado": "26/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "O Regal não atrapalhar",
+          "pct": 72,
+          "conta": "44% de sair prefixo. Se sair sufixo ruim, metade das vezes ainda dá certo",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 3,
+          "texto": "Revelar o segundo sufixo bom",
+          "pct": 40,
+          "conta": "O vídeo leva de duas a três tentativas",
+          "falha": "perde",
+          "estimativa": true
+        }
+      ],
+      "nota": "O raio Large é garantido no fim. A conta é de uma tentativa, a mesma da tabela de custo."
+    }
   },
   {
     "slug": "joias-fubgun",
@@ -745,6 +1330,18 @@
     ],
     "autor": "ChibaTTV",
     "atualizado": "25/12/2026",
-    "etapas": "3 na Sapphire, 2 na Emerald e 3 na Ruby"
+    "etapas": "3 na Sapphire, 2 na Emerald e 3 na Ruby",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 2,
+          "texto": "O Liquid tirar o sufixo ruim",
+          "pct": 50,
+          "conta": "Ele tira um dos dois sufixos, e isso vale para cada joia",
+          "falha": "perde"
+        }
+      ],
+      "nota": "A chance é por joia. Acertar as três seguidas, sem comprar nenhuma a mais, é 13%."
+    }
   }
 ]

@@ -116,6 +116,57 @@ def credito(c):
     return f'<p class="credito"><b>Craft de {e(c["autor"])}</b><br><a href="{c["video"]}" target="_blank" rel="noopener">{chamada}</a></p>'
 
 
+def numero(p):
+    """Percentual como aparece na página: inteiro ou, abaixo de 1%, com uma casa."""
+    return f"{p:.0f}%" if p >= 1 else f"{p:.1f}%".replace(".", ",")
+
+
+def faixa(p):
+    """Cor e nome da faixa. Os limites são os mesmos do degradê da barra no site.css."""
+    p = round(p)
+    return ("alta", "Mais certo") if p >= 60 else ("media", "Incerto") if p >= 25 else ("baixa", "Arriscado")
+
+
+def chance(c):
+    """Chance total do craft: todas as etapas de sorte multiplicadas."""
+    total = 100
+    for s in c["chance"]["sorte"]:
+        total *= s["pct"] / 100
+    return total
+
+
+def barra(p):
+    return f'<div class="barra" style="--p:{p:.1f}%"><i></i></div>'
+
+
+def medidor(c):
+    """Número grande e barra, no topo da página do craft."""
+    p = chance(c)
+    cor, nome = faixa(p)
+    vezes = round(100 / p, -1 if p < 1 else None)
+    resumo = f"Cerca de 1 em cada {vezes} dá certo" if vezes > 1 else "Quase sempre dá certo" if p >= 80 else "Dá certo na maioria das vezes"
+    return f"""<div class="chance {cor}"><p><b>{numero(p)}</b><span><strong>de chance de sucesso</strong>{resumo}. <a href="#chance">Ver a conta</a></span></p>
+{barra(p)}<ul aria-hidden="true"><li>Arriscado</li><li>Incerto</li><li>Mais certo</li></ul></div>"""
+
+
+def mini(c):
+    """Versão pequena do medidor, para a lista da página inicial."""
+    p = chance(c)
+    cor, nome = faixa(p)
+    return f'<div class="chance mini {cor}"><p><b>{numero(p)}</b> de chance. {nome}</p>{barra(p)}</div>'
+
+
+def conta(c):
+    """Seção que abre o percentual etapa por etapa."""
+    p, sorte = chance(c), c["chance"]["sorte"]
+    falhas = {"repete": "Se falhar, dá para tentar de novo pagando mais.", "perde": "Se falhar, recomece com outra base ou aceite o resultado."}
+    linhas = "".join(
+        f"""<li class="{faixa(s['pct'])[0]}"><div><h3>{e(s['texto'])}</h3><p>Etapa {s['etapa']}. {e(s['conta'])}{' (estimativa)' if s.get('estimativa') else ''}. {falhas[s['falha']]}</p></div><b>{numero(s['pct'])}</b>{barra(s['pct'])}</li>""" for s in sorte)
+    soma = f'<p class="total {faixa(p)[0]}">{" × ".join(numero(s["pct"]) for s in sorte)} = <b>{numero(p)}</b></p>' if len(sorte) > 1 else ""
+    return f"""<section id="chance"><h2>Chance de sucesso</h2><p>É a chance de terminar com a peça boa gastando só o material da parte de custo. Cada etapa que depende de sorte diminui o total. As etapas que não aparecem aqui são garantidas ou não mudam o resultado.</p>
+<ul class="conta">{linhas}</ul>{soma}<p>{e(c['chance']['nota'])}</p><p class="fonte">Conta desta página, feita com os pesos dos mods publicados no poe2db em 28/12/2026. Nas linhas marcadas como estimativa, parte dos pesos não é pública.</p></section>"""
+
+
 def dados(c, passos):
     return f"""<dl><dt>Etapas</dt><dd>{e(c.get('etapas', str(len(passos))))}</dd><dt>Custo</dt><dd>{e(c['custo'])}</dd><dt>Risco</dt><dd>{e(c['risco'])}</dd></dl>"""
 
@@ -125,10 +176,13 @@ for c in crafts:
     html = (RAIZ / f"conteudo/{c['slug']}.html").read_text("utf-8")
     passos = etapas(html)
     assert len(passos) == html.count("<li><div><h3>"), c["slug"]
+    assert all(s["etapa"] <= len(passos) for s in c["chance"]["sorte"]), c["slug"]
+    html = conta(c) + html
     secoes = re.findall(r'<section[^>]*id="([\w-]+)"[^>]*><h2>(.*?)</h2>', html)
     assert len(secoes) == html.count("<section"), c["slug"]
     img, larg, alt = c["imagem"]
     corpo = f"""<header><div><h1>{e(c['titulo'])}</h1><p>{e(c['resumo'])}</p>
+{medidor(c)}
 {credito(c)}
 {dados(c, passos)}</div>
 <div class="item"><img src="../img/{img}" alt="{e(c['item'])}" width="{larg}" height="{alt}"><b>{e(c['item'])}</b><span class="g">{e(c['nota'])}</span>{''.join(f'<span>{e(m)}</span>' for m in c['mods'])}</div></header>
@@ -139,7 +193,7 @@ for c in crafts:
 
     grupos.setdefault(c["grupo"], []).append(f"""<li class="linha"><div class="foto"><img src="img/{img}" alt="" width="{larg}" height="{alt}"></div>
 <div><h3><a href="{c['slug']}/">{e(c['titulo'])}</a></h3><p>{e(c['chamada'])}</p><p class="autor">Craft de {e(c['autor'])}, <a href="{c['video']}" target="_blank" rel="noopener">{f"guia no {e(c['fonte'])}" if "fonte" in c else "vídeo no YouTube"}</a></p></div>
-{dados(c, passos)}</li>""")
+<div>{mini(c)}{dados(c, passos)}</div></li>""")
 
     # A régua da página inicial usa o craft marcado com "destaque" no crafts.json
     if c.get("destaque"):
