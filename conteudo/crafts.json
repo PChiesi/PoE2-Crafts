@@ -218,6 +218,38 @@
     "atualizado": "27/12/2026"
   },
   {
+    "slug": "adagas-ornate-plate",
+    "grupo": "Armas",
+    "menu": "Adagas de Ambush",
+    "icone": [
+      "ornate-knife.webp",
+      13,
+      40
+    ],
+    "titulo": "Craft de Ornate Knife e Plate Piercer",
+    "resumo": "As duas adagas mais usadas em builds de Ambush, com dano físico, +2 em Attack Skills e efeitos refeitos no Reforging Bench. São nove etapas a partir de uma base mágica.",
+    "chamada": "Ornate Knife ou Plate Piercer com +2 em Attack Skills, para builds de Ambush. Tem versão econômica.",
+    "autor": "ChibaTTV",
+    "video": "https://youtu.be/T3UnMZJnf30",
+    "custo": "Cerca de 26 Divines, ou 9 na versão econômica",
+    "risco": "O prefixo profanado e os sufixos refeitos são sorte",
+    "imagem": [
+      "ornate-knife-grande.webp",
+      96,
+      300
+    ],
+    "item": "Ornate Knife",
+    "nota": "164–423 de dano no fim do vídeo",
+    "mods": [
+      "169% increased Physical Damage",
+      "73% increased Physical Damage",
+      "Adds 23 to 35 Physical Damage",
+      "+2 to Level of all Attack Skills",
+      "+9 to Maximum Darkness"
+    ],
+    "atualizado": "28/12/2026"
+  },
+  {
     "slug": "sceptre-minions",
     "grupo": "Armas",
     "menu": "Sceptre de minions",
@@ -404,6 +436,38 @@
       "+81–90 to maximum Energy Shield"
     ],
     "atualizado": "25/12/2026"
+  },
+  {
+    "slug": "peitoral-armour",
+    "grupo": "Armaduras",
+    "menu": "Abyssal Cuirass com Armour",
+    "icone": [
+      "abyssal-cuirass.webp",
+      24,
+      40
+    ],
+    "titulo": "Craft de peitoral com quase 3000 de Armour",
+    "resumo": "Uma Abyssal Cuirass em que a Armour também vale contra dano elemental, com vida e resistências. São dez etapas e um investimento alto, pensado para venda.",
+    "chamada": "Abyssal Cuirass com quase 3000 de Armour, vida e resistências. O craft mais caro do site.",
+    "autor": "SaVeQ",
+    "video": "https://youtu.be/prQjetKypAA",
+    "custo": "De 80 a 150 Divines por peça, segundo o autor",
+    "risco": "Fraturar é 25% por base, e quatro bases podem falhar",
+    "imagem": [
+      "abyssal-cuirass-grande.webp",
+      171,
+      280
+    ],
+    "item": "Abyssal Cuirass",
+    "nota": "2934 de Armour no fim do vídeo",
+    "mods": [
+      "107% increased Armour",
+      "+309 to Armour",
+      "+243 to maximum Life",
+      "+49% of Armour also applies to Elemental Damage",
+      "+45% to Cold Resistance"
+    ],
+    "atualizado": "28/12/2026"
   },
   {
     "slug": "amuleto-4-spirit",

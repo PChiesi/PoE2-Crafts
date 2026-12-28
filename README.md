@@ -12,6 +12,7 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | --- | --- | --- |
 | Wand para caster | ChibaTTV | https://youtu.be/Gyu-fHR8u8w |
 | Adaga física | Diztoh | https://youtu.be/nzqnuB6cTZo |
+| Ornate Knife e Plate Piercer | ChibaTTV | https://youtu.be/T3UnMZJnf30 |
 | Sceptre de minions | ELITE_LEGIONS | https://youtu.be/A1UQJ8gNCVA |
 | Slipstrike Vest com Evasion | ChibaTTV | https://youtu.be/giriVDMU3eY |
 | Vile Robe com Energy Shield | ChibaTTV | https://youtu.be/WAHMnu37mkg |
@@ -24,6 +25,7 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | Luvas +2 Projectile | XTheFarmerX | https://youtu.be/nMAnCiIoKEo |
 | Elmo com 500 de Energy Shield | soul_gaming | https://youtu.be/Y9gX-ycu8A8 |
 | Robe com Heart of Ice | animeprincess, com método de xshiroo | https://mobalytics.gg/poe-2/guides/cold-spellcaster-es-body-armour-heart-of-ice-crafting-guide |
+| Abyssal Cuirass com Armour | SaVeQ | https://youtu.be/prQjetKypAA |
 | Amuleto +4 com Spirit | Diztoh | https://youtu.be/iCCO2VUEHgQ |
 | Amuleto +3 com Spirit | Diztoh | https://youtu.be/dMXYtfgida8 |
 | Joia de Energy Shield | PaintMasterPoE | https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide |
