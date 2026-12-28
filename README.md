@@ -41,6 +41,7 @@ O [Guia de Farm](https://pchiesi.github.io/PoE2-Crafts/guia-de-farm/) é uma ár
 | Farm | Autor | Fonte |
 | --- | --- | --- |
 | Expedition com pouco investimento | Master T | https://youtu.be/OczmM_Dm9rU |
+| Bat Idol com Strongboxes | Bjotao, com método de R3ci e KingPinUwU | https://youtu.be/wcwNvm-fYxM |
 
 Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as imagens dos itens pertencem à Grinding Gear Games. As fontes Alegreya usam a licença SIL OFL (veja `fontes/`).
 

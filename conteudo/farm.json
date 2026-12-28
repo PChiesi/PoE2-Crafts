@@ -14,5 +14,21 @@
       ["Resultado", "Cerca de 20 Divines na sessão do vídeo"]
     ],
     "atualizado": "27/12/2026"
+  },
+  {
+    "slug": "bat-idol",
+    "menu": "Bat Idol, o morcego",
+    "titulo": "Bat Idol com Strongboxes",
+    "resumo": "Como usar o Bloodbound Feeder, o morcego dos Hunting Grounds, para fazer monstros raros soltarem Bat Idols de mais de 8 Divines. O segredo é encher o mapa de Strongboxes e só matar depois do toque.",
+    "chamada": "Leve o morcego até as Strongboxes, espere o toque nos monstros raros e venda os Bat Idols. Pede build forte.",
+    "autor": "Bjotao",
+    "video": "https://youtu.be/wcwNvm-fYxM",
+    "capa": "morcego-chuva-parado.webp",
+    "dados": [
+      ["Entrada", "Hunting Ground com Bloodbound Feeder e três Tablets de uns 2 Divines"],
+      ["Build", "Forte: que congele ou tenha muita defesa"],
+      ["Resultado", "181 Divines de lucro em quatro mapas no vídeo"]
+    ],
+    "atualizado": "28/12/2026"
   }
 ]
