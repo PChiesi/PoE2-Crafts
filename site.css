@@ -32,6 +32,10 @@ footer{background:var(--deep);font-size:16px;color:#c9c6e6}
 #menu ul ul{margin:4px 0 8px 29px;border-left:2px solid var(--line)}
 #menu ul ul a{display:flex;align-items:center;min-height:36px;padding:2px 10px 2px 30px;font-size:17px;color:#d6d3f5}
 .topo{display:none}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 10px 18px}
+#menu .areas a{display:grid;place-items:center;min-height:44px;border-radius:4px;box-shadow:inset 0 0 0 1px var(--line);font-size:17px;text-align:center}
+#menu .areas a:hover{background:#262158}
+#menu .areas a[aria-current]{background:var(--gold);color:#1a1433;font-weight:700;box-shadow:none}
 
 /* Cabeçalho do craft */
 header{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;align-items:center;background:var(--deep)}
@@ -83,6 +87,27 @@ tfoot td{font-weight:700;border-bottom:0}
 dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:20px 0 0}
 dt{color:var(--blue)}dd{margin:0}
 
+/* Guia de Farm */
+.farm h3{margin-top:30px}.farm .k h3,.farm h2+h3{margin-top:0}
+.farm figure{margin:0;width:100%}
+.farm figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.farm figcaption{margin-top:8px;font-size:16px;line-height:1.35;color:#c9c6e6}
+.farm section>figure{margin-top:24px}
+.figs{display:flex;flex-wrap:wrap;gap:20px 24px;align-items:flex-start;margin-top:20px}
+.farm .figs figure{flex:0 1 auto;width:auto}
+.pilha{display:grid;gap:18px}
+.dupla{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 36px;align-items:center;margin-top:20px}
+.farm .dupla figure{max-width:420px!important}
+.tempo{display:inline-block;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 4px}
+.rapido,.pontos{margin:0;padding-left:26px;max-width:68ch}.rapido li,.pontos li{padding:5px 0}
+.rapido li::marker{color:var(--gold);font-weight:700}
+.k.semnum h3::before{content:none}
+.farm .sum{margin-top:22px}
+.farm .k>li:first-child{border-top:0;padding-top:6px}
+.rola{overflow-x:auto}.larga{max-width:760px;margin-top:16px}
+.farm th:nth-child(n+2),.farm td:nth-child(n+2){text-align:left;white-space:normal;padding-left:16px}
+.linha.larga{max-width:none;margin:0;grid-template-columns:220px 5fr 4fr}
+
 /* Página inicial */
 .abre{background:var(--deep)}
 .abre h1{max-width:26ch}
@@ -102,7 +127,7 @@ dt{color:var(--blue)}dd{margin:0}
 .regua input{display:block;width:100%;height:44px;margin:0;accent-color:var(--gold);cursor:pointer}
 .regua output{font-weight:700;color:var(--gold)}
 
-@media(max-width:1100px){.linha{grid-template-columns:92px 1fr}.linha dl{grid-column:2}.craft{grid-template-columns:1fr}}
+@media(max-width:1100px){.linha.larga{grid-template-columns:180px 1fr}.linha{grid-template-columns:92px 1fr}.linha dl{grid-column:2}.craft{grid-template-columns:1fr}}
 @media(max-width:860px){
 body{display:block}section{scroll-margin-top:64px}
 .topo{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;background:var(--deep);border-bottom:1px solid var(--line);padding:6px 16px}
@@ -110,5 +135,5 @@ body{display:block}section{scroll-margin-top:64px}
 .topo button{font:700 18px "Alegreya Sans",sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--gold);color:#1a1433;cursor:pointer}
 #menu{display:none;position:fixed;inset:0 auto 0 0;width:min(320px,86vw);height:100dvh}
 #menu:popover-open{display:block}#menu::backdrop{background:#0009}}
-@media(max-width:600px){table{font-size:16px}.p img{max-width:32px;max-height:32px}.linha{grid-template-columns:64px 1fr;gap:10px 16px}.foto img{max-height:92px}.linha dl{grid-column:1/-1}}
+@media(max-width:600px){.linha.larga{grid-template-columns:1fr}.linha.larga .foto{justify-items:start}table{font-size:16px}.p img{max-width:32px;max-height:32px}.linha{grid-template-columns:64px 1fr;gap:10px 16px}.foto img{max-height:92px}.linha dl{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

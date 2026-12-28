@@ -35,6 +35,12 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | Time-Lost Sapphire | Zen_M | https://youtu.be/IKC9DquM7GM |
 | Anel com Item Rarity | Fre drik | https://youtu.be/jxR1-YrligI |
 
+O [Guia de Farm](https://pchiesi.github.io/PoE2-Crafts/guia-de-farm/) é uma área separada dos crafts.
+
+| Farm | Autor | Fonte |
+| --- | --- | --- |
+| Expedition com pouco investimento | Master T | https://youtu.be/OczmM_Dm9rU |
+
 Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as imagens dos itens pertencem à Grinding Gear Games. As fontes Alegreya usam a licença SIL OFL (veja `fontes/`).
 
 ## Adicionar um craft
@@ -43,3 +49,10 @@ Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as image
 2. Coloque os ícones em `img/`.
 3. Descreva o craft em `conteudo/crafts.json`, com o autor e o link da fonte em `video`. Se a fonte for um guia em texto, preencha também `fonte` com o nome do site, como `Maxroll`. O campo `grupo` diz em que parte do menu lateral ele aparece, e `"destaque": true` escolhe o craft da régua da página inicial.
 4. Rode `python3 gerar.py` e suba o resultado. Não edite os `index.html` à mão.
+
+## Adicionar um farm
+
+1. Crie `conteudo/farm/<slug>.html`. Cada parte é uma `<section id="...">` que começa com `<h2>`.
+2. Coloque as imagens em `img/farm/`, em WebP. Uma animação precisa também de `<nome>-parado.webp`.
+3. No texto, use `{{t 9:42}}` para ligar ao minuto do vídeo, `{{img nome|legenda}}` e `{{anim nome|legenda}}`.
+4. Descreva o farm em `conteudo/farm.json` e rode `python3 gerar.py`.

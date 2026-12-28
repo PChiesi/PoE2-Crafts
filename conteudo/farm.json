@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "expedition",
+    "menu": "Expedition barata",
+    "titulo": "Expedition com pouco investimento",
+    "resumo": "Como fazer Divines nas Grand Expeditions usando só Waystones Tier 15 brancas, sem Tablets e com qualquer build. O foco são os baús e as recompensas dos Remnants, não os monstros.",
+    "chamada": "Grand Expeditions em mapas brancos: abrir baús de moeda, escolher Remnants com Divine e sair. Serve para build fraca.",
+    "autor": "Master T",
+    "video": "https://youtu.be/OczmM_Dm9rU",
+    "capa": "bau-parado.webp",
+    "dados": [
+      ["Entrada", "Um Logbook, cerca de 40 Exalted no vídeo"],
+      ["Mapa", "Waystone Tier 15 branca, sem Tablets"],
+      ["Resultado", "Cerca de 20 Divines na sessão do vídeo"]
+    ],
+    "atualizado": "27/12/2026"
+  }
+]
