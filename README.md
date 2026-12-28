@@ -32,7 +32,7 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | Joia de minions | LilBotQ | https://youtu.be/l5E0ZKaFCq0 |
 | Emerald para projétil | Seoks | https://youtu.be/S9RnW1BcA5A |
 | Joias com Putrefaction | Unstoppablebtw | https://youtu.be/3AkQuaW7U4k |
-| Time-Lost Sapphire | Zen_M | https://youtu.be/IKC9DquM7GM |
+| Time-Lost Sapphire para minions | Zen_M | https://youtu.be/IKC9DquM7GM |
 | Anel com Item Rarity | Fre drik | https://youtu.be/jxR1-YrligI |
 
 O [Guia de Farm](https://pchiesi.github.io/PoE2-Crafts/guia-de-farm/) é uma área separada dos crafts.

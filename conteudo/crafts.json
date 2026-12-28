@@ -1252,19 +1252,19 @@
   {
     "slug": "time-lost-sapphire-raio",
     "grupo": "Joias",
-    "menu": "Time-Lost Sapphire",
+    "menu": "Time-Lost de minions",
     "icone": [
       "time-lost-sapphire.webp",
       40,
       40
     ],
-    "titulo": "Craft de Time-Lost Sapphire com raio Large",
-    "resumo": "Uma joia que melhora os passivos ao redor, com dois sufixos de crítico e raio Large garantido. São cinco etapas simples.",
-    "chamada": "Joia que melhora os passivos ao redor, com crítico para você ou para os minions.",
+    "titulo": "Craft de Time-Lost Sapphire para minions",
+    "resumo": "Uma joia que faz os passivos ao redor fortalecerem os minions, com dois sufixos de minion e raio Large garantido. São cinco etapas simples.",
+    "chamada": "Joia que faz os passivos ao redor fortalecerem os minions.",
     "autor": "Zen_M",
     "video": "https://youtu.be/IKC9DquM7GM",
     "custo": "Cerca de 0,7 Divine por tentativa, se a base custar 7 Chaos",
-    "risco": "O segundo sufixo leva de duas a três tentativas",
+    "risco": "O segundo sufixo de minion leva cerca de três tentativas",
     "imagem": [
       "time-lost-sapphire.webp",
       112,
@@ -1290,9 +1290,9 @@
         },
         {
           "etapa": 3,
-          "texto": "Revelar o segundo sufixo bom",
-          "pct": 40,
-          "conta": "O vídeo leva de duas a três tentativas",
+          "texto": "Revelar o segundo sufixo de minion",
+          "pct": 35,
+          "conta": "O Well of Souls mostra 3 opções. São 5 sufixos bons entre 39, com chance igual para todos",
           "falha": "perde",
           "estimativa": true
         }
