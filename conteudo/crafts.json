@@ -1059,6 +1059,66 @@
     }
   },
   {
+    "slug": "heart-of-the-well",
+    "grupo": "Joias",
+    "menu": "Heart of the Well",
+    "icone": [
+      "heart-of-the-well.webp",
+      40,
+      40
+    ],
+    "titulo": "Heart of the Well: craft e rank dos mods",
+    "resumo": "Junte três joias ruins na bancada, ganhe uma nova sem identificar e revele os mods outra vez. A página traz os 68 mods em rank S, A, B e C, separados por tema.",
+    "chamada": "Três joias ruins viram uma nova para revelar. Com o rank S, A, B e C dos 68 mods.",
+    "autor": "TheMidTierGamer",
+    "video": "https://youtu.be/FzEsXOevBtE",
+    "custo": "Até 1 Divine por tentativa, com joias de até 7 Chaos",
+    "risco": "A maioria sai sem valor e volta para a bancada",
+    "imagem": [
+      "heart-of-the-well-grande.webp",
+      176,
+      176
+    ],
+    "item": "Heart of the Well",
+    "nota": "Exemplo do resultado procurado",
+    "mods": [
+      "Gain 13% of Damage as Extra Lightning Damage",
+      "Gain 12% of Damage as Extra Cold Damage",
+      "Recover 2% of maximum Mana on Kill",
+      "10% increased Critical Damage Bonus"
+    ],
+    "atualizado": "28/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 3,
+          "texto": "O primeiro prefixo é dano extra",
+          "pct": 32,
+          "conta": "O Well of Souls mostra 3 opções. São 4 mods de dano extra entre 34 prefixos, com chance igual para todos",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 4,
+          "texto": "Pelo menos um sufixo S ou A",
+          "pct": 89,
+          "conta": "São 10 sufixos S ou A entre 34, sem contar os de minion, em duas revelações",
+          "falha": "perde",
+          "estimativa": true
+        },
+        {
+          "etapa": 5,
+          "texto": "O último prefixo também é dano extra",
+          "pct": 26,
+          "conta": "Sobram 3 mods de dano extra entre 33 prefixos",
+          "falha": "perde",
+          "estimativa": true
+        }
+      ],
+      "nota": "A conta é da joia dos sonhos, com dois danos extras e um bom sufixo. A chance de sair pelo menos um dano extra é bem maior, 55%, e joias assim também podem vender."
+    }
+  },
+  {
     "slug": "joia-energy-shield",
     "grupo": "Joias",
     "menu": "Joia de Energy Shield",

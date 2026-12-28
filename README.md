@@ -28,6 +28,7 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | Abyssal Cuirass com Armour | SaVeQ | https://youtu.be/prQjetKypAA |
 | Amuleto +4 com Spirit | Diztoh | https://youtu.be/iCCO2VUEHgQ |
 | Amuleto +3 com Spirit | Diztoh | https://youtu.be/dMXYtfgida8 |
+| Heart of the Well | TheMidTierGamer | https://youtu.be/FzEsXOevBtE |
 | Joia de Energy Shield | PaintMasterPoE | https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide |
 | Joia de minions | LilBotQ | https://youtu.be/l5E0ZKaFCq0 |
 | Emerald para projétil | Seoks | https://youtu.be/S9RnW1BcA5A |
