@@ -108,7 +108,7 @@
         },
         {
           "etapa": 7,
-          "texto": "A Essence não levar o crítico",
+          "texto": "A Essence não leva o crítico",
           "pct": 50,
           "conta": "Ela tira um dos dois sufixos soltos",
           "falha": "repete"
@@ -131,7 +131,7 @@
     "chamada": "Greatsword com +3 em Attack Skills, a partir de uma base mágica barata. Bom craft de arma para começar.",
     "video": "https://youtu.be/2mrbDno6WT8",
     "custo": "Cerca de 8 Divines, com a base",
-    "risco": "O prefixo profanado e os sufixos refeitos são sorte",
+    "risco": "O prefixo profanado e os sufixos refeitos dependem da sorte",
     "imagem": [
       "greatsword-grande.webp",
       148,
@@ -153,13 +153,13 @@
           "etapa": 7,
           "texto": "Revelar um prefixo de dano que ajude",
           "pct": 66,
-          "conta": "Três opções no Well of Souls. Conta o híbrido físico e o dano elemental fixo alto",
+          "conta": "Três opções no Well of Souls. Valem o híbrido físico e o dano elemental fixo alto",
           "falha": "perde",
           "estimativa": true
         },
         {
           "etapa": 9,
-          "texto": "Sair um dos dois melhores efeitos da Bloodmark",
+          "texto": "Sai um dos dois melhores efeitos da Bloodmark",
           "pct": 50,
           "conta": "Dois de quatro efeitos, com chance igual",
           "falha": "perde",
@@ -169,7 +169,7 @@
           "etapa": 10,
           "texto": "Melhorar os valores com Divine",
           "pct": 75,
-          "conta": "2 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "conta": "2 Divines. Em cada um, a chance de o mod principal cair na metade de cima da faixa é de 50%",
           "falha": "repete"
         }
       ],
@@ -217,7 +217,7 @@
         },
         {
           "etapa": 4,
-          "texto": "Aparecer o dano físico do Kurgal",
+          "texto": "Aparece o dano físico de Kurgal",
           "pct": 33,
           "conta": "O Omen garante um prefixo de Kurgal, e são três",
           "falha": "perde",
@@ -225,7 +225,7 @@
         },
         {
           "etapa": 6,
-          "texto": "A Essence não levar o melhor sufixo",
+          "texto": "A Essence não leva o melhor sufixo",
           "pct": 67,
           "conta": "Ela tira um de três sufixos",
           "falha": "perde"
@@ -234,7 +234,7 @@
           "etapa": 7,
           "texto": "Melhorar os valores com Divine",
           "pct": 94,
-          "conta": "4 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "conta": "4 Divines. Em cada um, a chance de o mod principal cair na metade de cima da faixa é de 50%",
           "falha": "repete"
         }
       ],
@@ -256,7 +256,7 @@
     "autor": "PKHI",
     "video": "https://youtu.be/ZB62LnVJeic",
     "custo": "Cerca de 17 Divines no mínimo, 40 ou mais na prática",
-    "risco": "Só 1 em 3 bases passa da segunda etapa",
+    "risco": "Só 1 em cada 3 bases passa da segunda etapa",
     "imagem": [
       "extravagant-crossbow-grande.webp",
       151,
@@ -275,7 +275,7 @@
       "sorte": [
         {
           "etapa": 2,
-          "texto": "A marca virar chance de dobrar projéteis",
+          "texto": "A marca vira chance de dobrar projéteis",
           "pct": 33,
           "conta": "Um de três efeitos, com chance igual",
           "falha": "perde"
@@ -289,7 +289,7 @@
         },
         {
           "etapa": 4,
-          "texto": "Sair o segundo prefixo de dano",
+          "texto": "Sai o segundo prefixo de dano",
           "pct": 47,
           "conta": "No Regal ou, se ele cair em sufixo, no Perfect Exalted",
           "falha": "perde"
@@ -365,7 +365,7 @@
     "autor": "Diztoh",
     "video": "https://youtu.be/nzqnuB6cTZo",
     "custo": "Cerca de 50 Divines, e pode passar muito disso",
-    "risco": "Fraturar é 25%, e o Attack Speed leva várias tentativas",
+    "risco": "A fratura tem 25% de chance, e o Attack Speed leva várias tentativas",
     "imagem": [
       "spectral-kris-grande.webp",
       88,
@@ -399,7 +399,7 @@
         },
         {
           "etapa": 5,
-          "texto": "O Perfect Exalted trazer o dano físico fixo",
+          "texto": "O Perfect Exalted traz o dano físico fixo",
           "pct": 13,
           "conta": "Um orb. É a parte que Diztoh chama de muita sorte",
           "falha": "repete"
@@ -413,7 +413,7 @@
           "estimativa": true
         }
       ],
-      "nota": "Este número é para os 52 Divines da tabela de custo. Só a primeira linha perde a base. As outras dá para repetir, e é por isso que o custo real passa muito disso."
+      "nota": "Este número é para os 52 Divines da tabela de custo. Você só perde a base na primeira linha. As outras etapas podem ser repetidas, e é por isso que o custo real passa muito disso."
     }
   },
   {
@@ -431,7 +431,7 @@
     "autor": "ChibaTTV",
     "video": "https://youtu.be/T3UnMZJnf30",
     "custo": "Cerca de 26 Divines, ou 9 na versão econômica",
-    "risco": "O prefixo profanado e os sufixos refeitos são sorte",
+    "risco": "O prefixo profanado e os sufixos refeitos dependem da sorte",
     "imagem": [
       "ornate-knife-grande.webp",
       96,
@@ -459,7 +459,7 @@
         },
         {
           "etapa": 8,
-          "texto": "Sair Toxic Pustule ou Engulf in Darkness",
+          "texto": "Sai Toxic Pustule ou Engulf in Darkness",
           "pct": 50,
           "conta": "Dois de quatro efeitos da Bloodmark",
           "falha": "perde"
@@ -468,7 +468,7 @@
           "etapa": 9,
           "texto": "Melhorar os valores com Divine",
           "pct": 98,
-          "conta": "6 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "conta": "6 Divines. Em cada um, a chance de o mod principal cair na metade de cima da faixa é de 50%",
           "falha": "repete"
         }
       ],
@@ -509,9 +509,9 @@
       "sorte": [
         {
           "etapa": 6,
-          "texto": "Sair pelo menos um mod útil para minions",
+          "texto": "Sai pelo menos um mod útil para minions",
           "pct": 89,
-          "conta": "Quatro marcas ao acaso: Spirit, ou vida, velocidade, crítico e resistência",
+          "conta": "Quatro marcas ao acaso. Valem Spirit, vida, velocidade, crítico e resistência",
           "falha": "perde"
         }
       ],
@@ -553,7 +553,7 @@
       "sorte": [
         {
           "etapa": 2,
-          "texto": "O Regal trazer um mod que preste",
+          "texto": "O Regal traz um mod bom",
           "pct": 52,
           "conta": "Resistência, vida ou Evasion",
           "falha": "perde"
@@ -568,7 +568,7 @@
         },
         {
           "etapa": 6,
-          "texto": "A marca do prefixo virar Evasion ou vida",
+          "texto": "A marca do prefixo vira Evasion ou vida",
           "pct": 78,
           "conta": "Uma marca no Reforging Bench",
           "falha": "perde",
@@ -576,7 +576,7 @@
         },
         {
           "etapa": 6,
-          "texto": "O último sufixo sair resistência",
+          "texto": "O último sufixo é uma resistência",
           "pct": 49,
           "conta": "Duas chances: o Perfect Exalted e a marca",
           "falha": "perde",
@@ -586,7 +586,7 @@
           "etapa": 8,
           "texto": "Melhorar os valores com Divine",
           "pct": 88,
-          "conta": "3 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "conta": "3 Divines. Em cada um, a chance de o mod principal cair na metade de cima da faixa é de 50%",
           "falha": "repete"
         }
       ],
@@ -627,9 +627,9 @@
       "sorte": [
         {
           "etapa": 4,
-          "texto": "Sair pelo menos um sufixo bom",
+          "texto": "Sai pelo menos um sufixo bom",
           "pct": 68,
-          "conta": "Dois sufixos. Conta resistência e Intelligence",
+          "conta": "Dois sufixos. Valem resistência e Intelligence",
           "falha": "perde"
         },
         {
@@ -641,7 +641,7 @@
         },
         {
           "etapa": 6,
-          "texto": "A marca virar vida ou Energy Shield",
+          "texto": "A marca vira vida ou Energy Shield",
           "pct": 61,
           "conta": "Uma marca no Reforging Bench",
           "falha": "perde",
@@ -651,11 +651,11 @@
           "etapa": 7,
           "texto": "Melhorar os valores com Divine",
           "pct": 75,
-          "conta": "2 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "conta": "2 Divines. Em cada um, a chance de o mod principal cair na metade de cima da faixa é de 50%",
           "falha": "repete"
         }
       ],
-      "nota": "Acertar aqui é ter uma Robe boa de usar. Vender com lucro é mais difícil, como mostra a parte de custo."
+      "nota": "Aqui, dar certo é terminar com uma Robe boa de usar. Vender com lucro é mais difícil, como mostra a parte de custo."
     }
   },
   {
@@ -668,12 +668,12 @@
       40
     ],
     "titulo": "Craft de luvas +2 Projectile",
-    "resumo": "Secured Wraps com três prefixos fortes e +2 em Projectile Skills, pelo jeito barato. São nove etapas, e dois sufixos fraturados deixam tentar o +2 quantas vezes quiser.",
+    "resumo": "Secured Wraps com três prefixos fortes e +2 em Projectile Skills, pelo jeito barato. São nove etapas, e dois sufixos fraturados permitem tentar o +2 quantas vezes você quiser.",
     "chamada": "Secured Wraps com três prefixos fortes e +2 em Projectile Skills. Cada tentativa do +2 custa cerca de 6 Chaos.",
     "autor": "XTheFarmerX",
     "video": "https://youtu.be/nMAnCiIoKEo",
     "custo": "Cerca de 25 Divines em média, sem a base",
-    "risco": "O número de tentativas até o +2 é sorte",
+    "risco": "O número de tentativas até o +2 depende da sorte",
     "imagem": [
       "secured-wraps-grande.webp",
       296,
@@ -715,7 +715,7 @@
           "estimativa": true
         }
       ],
-      "nota": "Nenhuma dessas etapas estraga a luva. Quem continua tentando chega lá, só que gastando mais. A fratura não entra porque qualquer resultado dá para aproveitar."
+      "nota": "Nenhuma dessas etapas estraga a luva. Quem continua tentando chega lá, mas gasta mais. A fratura não entra na conta porque dá para aproveitar qualquer resultado."
     }
   },
   {
@@ -733,7 +733,7 @@
     "autor": "soul_gaming",
     "video": "https://youtu.be/Y9gX-ycu8A8",
     "custo": "Cerca de 7 Divines, com a base",
-    "risco": "Só o terceiro prefixo e dois sufixos são sorte",
+    "risco": "Só o terceiro prefixo e dois sufixos dependem da sorte",
     "imagem": [
       "ancestral-tiara-grande.webp",
       275,
@@ -759,9 +759,9 @@
         },
         {
           "etapa": 5,
-          "texto": "Sair pelo menos um sufixo útil",
+          "texto": "Sai pelo menos um sufixo útil",
           "pct": 80,
-          "conta": "Dois Greater Exalted. Conta resistência e menos requisito de atributo",
+          "conta": "Dois Greater Exalted. Valem resistência e menos requisito de atributo",
           "falha": "perde"
         }
       ],
@@ -803,7 +803,7 @@
       "sorte": [
         {
           "etapa": 5,
-          "texto": "Sair o Heart of Ice",
+          "texto": "Sai o Heart of Ice",
           "pct": 67,
           "conta": "Um de cinco efeitos, em cinco bases",
           "falha": "perde",
@@ -829,20 +829,20 @@
       24,
       40
     ],
-    "titulo": "Craft de peitoral com quase 3000 de Armour",
+    "titulo": "Craft de peitoral com quase 3.000 de Armour",
     "resumo": "Uma Abyssal Cuirass em que a Armour também vale contra dano elemental, com vida e resistências. São dez etapas e um investimento alto, pensado para venda.",
-    "chamada": "Abyssal Cuirass com quase 3000 de Armour, vida e resistências. Um dos crafts mais caros do site.",
+    "chamada": "Abyssal Cuirass com quase 3.000 de Armour, vida e resistências. Um dos crafts mais caros do site.",
     "autor": "SaVeQ",
     "video": "https://youtu.be/prQjetKypAA",
     "custo": "De 80 a 150 Divines por peça, segundo o autor",
-    "risco": "Fraturar é 25% por base, e quatro bases podem falhar",
+    "risco": "A fratura tem 25% de chance por base, e as quatro podem falhar",
     "imagem": [
       "abyssal-cuirass-grande.webp",
       171,
       280
     ],
     "item": "Abyssal Cuirass",
-    "nota": "2934 de Armour no fim do vídeo",
+    "nota": "2.934 de Armour no fim do vídeo",
     "mods": [
       "107% increased Armour",
       "+309 to Armour",
@@ -876,21 +876,21 @@
         },
         {
           "etapa": 6,
-          "texto": "Sair a segunda resistência, T3 ou melhor",
+          "texto": "Sai a segunda resistência, T3 ou melhor",
           "pct": 49,
           "conta": "Três tentativas de 20% cada",
           "falha": "repete"
         },
         {
           "etapa": 7,
-          "texto": "Sair pelo menos um prefixo bom",
+          "texto": "Sai pelo menos um prefixo bom",
           "pct": 98,
-          "conta": "Dois prefixos. Conta Armour e vida",
+          "conta": "Dois prefixos. Valem Armour e vida",
           "falha": "repete"
         },
         {
           "etapa": 8,
-          "texto": "O Whittling trazer Armour ou vida em tier alto",
+          "texto": "O Whittling traz Armour ou vida em tier alto",
           "pct": 28,
           "conta": "Uma tentativa",
           "falha": "repete"
@@ -906,11 +906,11 @@
           "etapa": 10,
           "texto": "Melhorar os valores com Divine",
           "pct": 75,
-          "conta": "2 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "conta": "2 Divines. Em cada um, a chance de o mod principal cair na metade de cima da faixa é de 50%",
           "falha": "repete"
         }
       ],
-      "nota": "Este número é para os 112 Divines da tabela de custo. Só a fratura perde a base. As outras etapas dá para repetir pagando mais."
+      "nota": "Este número é para os 112 Divines da tabela de custo. Você só perde a base na fratura. As outras etapas podem ser repetidas, pagando mais."
     }
   },
   {
@@ -957,7 +957,7 @@
           "etapa": 9,
           "texto": "Melhorar os valores com Divine",
           "pct": 94,
-          "conta": "4 Divines, com 50% de chance em cada um de o mod principal cair na metade de cima da faixa",
+          "conta": "4 Divines. Em cada um, a chance de o mod principal cair na metade de cima da faixa é de 50%",
           "falha": "repete"
         }
       ],
@@ -978,7 +978,7 @@
     "chamada": "Gold Amulet com +3 em Melee Skills e 40 de Spirit. Dá para tentar o Spirit sem arriscar o resto.",
     "video": "https://youtu.be/dMXYtfgida8",
     "custo": "Cerca de 30 a 54 Divines, com a base",
-    "risco": "O número de tentativas até o Spirit é sorte",
+    "risco": "O número de tentativas até o Spirit depende da sorte",
     "imagem": [
       "gold-amulet-grande.webp",
       195,
@@ -1016,7 +1016,7 @@
     "autor": "Fre drik",
     "video": "https://youtu.be/jxR1-YrligI",
     "custo": "Cerca de 0,2 a 5 Divines, sem a base",
-    "risco": "Os dois Exalted e o Reforge final são sorte",
+    "risco": "Os dois Exalted e o Reforge final dependem da sorte",
     "imagem": [
       "gold-ring.png",
       94,
@@ -1040,7 +1040,7 @@
       "sorte": [
         {
           "etapa": 4,
-          "texto": "Chegar ao fim com no máximo um mod ruim",
+          "texto": "Chegar à última etapa com no máximo um mod ruim",
           "pct": 26,
           "conta": "Dois Exalted e o osso: 38% de sair resistência, 19% de sair dano no prefixo e 45% na revelação",
           "falha": "perde",
@@ -1072,7 +1072,7 @@
     "chamada": "Sapphire quase pronta que troca um prefixo ruim por Energy Shield. Duas etapas.",
     "autor": "PaintMasterPoE",
     "video": "https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide",
-    "custo": "Até 1 Divine, quase tudo na base",
+    "custo": "Cerca de 0,8 Divine, se a base custar 20 Chaos",
     "risco": "50% de chance de sair o prefixo bom",
     "imagem": [
       "sapphire.webp",
@@ -1093,7 +1093,7 @@
       "sorte": [
         {
           "etapa": 2,
-          "texto": "Sair o prefixo ruim",
+          "texto": "Sai o prefixo ruim",
           "pct": 50,
           "conta": "O Liquid tira um dos dois prefixos",
           "falha": "perde"
@@ -1116,7 +1116,7 @@
     "chamada": "Sapphire de minions que troca só o sufixo ruim. Serve para qualquer joia rara.",
     "autor": "LilBotQ",
     "video": "https://youtu.be/l5E0ZKaFCq0",
-    "custo": "Até 1 Divine, com a base",
+    "custo": "Cerca de 1 Divine, se a base custar 15 Chaos",
     "risco": "50% de chance de sair o sufixo bom",
     "imagem": [
       "sapphire.webp",
@@ -1136,7 +1136,7 @@
       "sorte": [
         {
           "etapa": 2,
-          "texto": "Sair o sufixo ruim",
+          "texto": "Sai o sufixo ruim",
           "pct": 50,
           "conta": "O osso tira um dos dois sufixos",
           "falha": "perde"
@@ -1145,7 +1145,7 @@
           "etapa": 3,
           "texto": "Revelar um sufixo que ajude minions",
           "pct": 31,
-          "conta": "Três opções. Conta os sufixos de minions e Mana on Kill, supondo pesos iguais",
+          "conta": "Três opções. Valem os sufixos de minions e Mana on Kill, supondo pesos iguais",
           "falha": "perde",
           "estimativa": true
         }
@@ -1163,12 +1163,12 @@
       40
     ],
     "titulo": "Craft de Emerald para projétil",
-    "resumo": "Emeralds mágicas de 1 Exalted com dois mods bons viram raras com Regal e Cranium. Você descarta as ruins antes de gastar o material mais caro.",
+    "resumo": "Emeralds mágicas baratas com dois mods bons viram raras com Regal e Cranium. Você descarta as ruins antes de gastar o material mais caro.",
     "chamada": "Emerald mágica barata que vira rara com Regal e Cranium. Boa para arco.",
     "autor": "Seoks",
     "video": "https://youtu.be/S9RnW1BcA5A",
     "custo": "Cerca de 6 Chaos por joia",
-    "risco": "O Regal e a revelação são sorte",
+    "risco": "O Regal e a revelação dependem da sorte",
     "imagem": [
       "emerald.webp",
       112,
@@ -1187,9 +1187,9 @@
       "sorte": [
         {
           "etapa": 2,
-          "texto": "O Regal trazer um mod útil",
+          "texto": "O Regal traz um mod útil",
           "pct": 29,
-          "conta": "Conta os mods de projétil, ataque, crítico, Shock e dano elemental, supondo pesos iguais",
+          "conta": "Valem os mods de projétil, ataque, crítico, Shock e dano elemental, supondo pesos iguais",
           "falha": "perde",
           "estimativa": true
         },
@@ -1239,7 +1239,7 @@
       "sorte": [
         {
           "etapa": 4,
-          "texto": "A joia sair com valor",
+          "texto": "A joia sai com valor",
           "pct": 14,
           "conta": "7 de 50 joias no vídeo, na 0.3",
           "falha": "perde",
@@ -1259,11 +1259,11 @@
       40
     ],
     "titulo": "Craft de Time-Lost Sapphire com raio Large",
-    "resumo": "Uma joia que melhora os passivos ao redor, com dois sufixos de crítico e raio Large garantido. É a mais longa das cinco, com cinco etapas simples.",
+    "resumo": "Uma joia que melhora os passivos ao redor, com dois sufixos de crítico e raio Large garantido. São cinco etapas simples.",
     "chamada": "Joia que melhora os passivos ao redor, com crítico para você ou para os minions.",
     "autor": "Zen_M",
     "video": "https://youtu.be/IKC9DquM7GM",
-    "custo": "Até 1 Divine por tentativa",
+    "custo": "Cerca de 0,7 Divine por tentativa, se a base custar 7 Chaos",
     "risco": "O segundo sufixo leva de duas a três tentativas",
     "imagem": [
       "time-lost-sapphire.webp",
@@ -1282,9 +1282,9 @@
       "sorte": [
         {
           "etapa": 2,
-          "texto": "O Regal não atrapalhar",
+          "texto": "O Regal não atrapalha",
           "pct": 72,
-          "conta": "44% de sair prefixo. Se sair sufixo ruim, metade das vezes ainda dá certo",
+          "conta": "A chance de sair prefixo é de 44%. Se sair um sufixo ruim, ainda dá certo em metade das vezes",
           "falha": "perde",
           "estimativa": true
         },
@@ -1335,7 +1335,7 @@
       "sorte": [
         {
           "etapa": 2,
-          "texto": "O Liquid tirar o sufixo ruim",
+          "texto": "O Liquid tira o sufixo ruim",
           "pct": 50,
           "conta": "Ele tira um dos dois sufixos, e isso vale para cada joia",
           "falha": "perde"
