@@ -143,7 +143,7 @@ def medidor(c):
     """Número grande e barra, no topo da página do craft."""
     p = chance(c)
     cor, nome = faixa(p)
-    vezes = round(100 / p, -1 if p < 1 else None)
+    vezes = round(100 / p) if p >= 1 else round(10 / p) * 10
     resumo = f"Cerca de 1 em cada {vezes} dá certo" if vezes > 1 else "Quase sempre dá certo" if p >= 80 else "Dá certo na maioria das vezes"
     return f"""<div class="chance {cor}"><p><b>{numero(p)}</b><span><strong>de chance de sucesso</strong>{resumo}. <a href="#chance">Ver a conta</a></span></p>
 {barra(p)}<ul aria-hidden="true"><li>Arriscado</li><li>Incerto</li><li>Mais certo</li></ul></div>"""
