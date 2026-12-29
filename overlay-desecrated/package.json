@@ -1,0 +1,21 @@
+{
+  "name": "overlay-desecrated",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Overlay de Desecrated para o Path of Exile 2",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "electron": "^40.10.6"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "allowScripts": {
+    "electron@40.10.6": true
+  }
+}
