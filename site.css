@@ -170,6 +170,16 @@ dt{color:var(--blue)}dd{margin:0}
 .farm th:nth-child(n+2),.farm td:nth-child(n+2){text-align:left;white-space:normal;padding-left:16px}
 .linha.larga{max-width:none;margin:0;grid-template-columns:220px 5fr 4fr}
 
+/* Overlay: chamada no topo da inicial e da Heart of the Well, link no menu e página própria */
+.programa{display:grid;grid-template-columns:64px 1fr auto;gap:12px 22px;align-items:center;padding:22px max(clamp(16px,4vw,56px),calc(100% - 1060px)) 22px clamp(16px,4vw,56px);background:#332d73;border-block:2px solid var(--gold)}
+.programa h2{font-size:27px;margin:0}.programa p{margin-top:4px}
+.programa .b a{flex:0 1 auto;padding-inline:20px}
+.baixar{box-shadow:inset 0 0 0 1px var(--gold);margin:14px 10px 0}
+@media(max-height:560px){#menu{overflow-y:auto}.arvore,.achados{flex:none;overflow:visible}}
+.baixar small{display:block;font-size:15px;font-weight:400;color:var(--gold)}
+header .b{margin-top:22px;max-width:440px}
+.tela img{display:block;width:min(100%,380px);height:auto;margin:0 auto;border-radius:10px}
+
 /* Página inicial */
 .abre{background:var(--deep)}
 .abre h1{max-width:26ch}
@@ -189,7 +199,7 @@ dt{color:var(--blue)}dd{margin:0}
 .regua input{display:block;width:100%;height:44px;margin:0;accent-color:var(--gold);cursor:pointer}
 .regua output{font-weight:700;color:var(--gold)}
 
-@media(max-width:1100px){.linha.larga{grid-template-columns:180px 1fr}.linha{grid-template-columns:92px 1fr}.linha>:nth-child(3){grid-column:2}.craft{grid-template-columns:1fr}}
+@media(max-width:1100px){.programa{grid-template-columns:64px 1fr}.programa .b{grid-column:1/-1}.programa .b a{flex:1 1 140px}.linha.larga{grid-template-columns:180px 1fr}.linha{grid-template-columns:92px 1fr}.linha>:nth-child(3){grid-column:2}.craft{grid-template-columns:1fr}}
 @media(max-width:860px){
 body{display:block}section{scroll-margin-top:64px}
 .topo{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;background:var(--deep);border-bottom:1px solid var(--line);padding:6px 16px}

@@ -47,15 +47,22 @@ def areas(base, farm):
     return f'<div class="areas"><a href="{base or './'}"{c}>Crafts</a><a href="{base}guia-de-farm/"{f}>Guia de Farm</a></div>'
 
 
+def programa(base):
+    """Chamada do overlay, com o botão de baixar. Fica no topo da inicial e dos crafts com "programa": true."""
+    return f"""<aside class="programa"><img src="{base}img/preserved-jawbone.webp" alt="" width="64" height="64"><div><h2>Overlay de Desecrated</h2><p>Programa gratuito para Windows. Lê as três opções do Well of Souls na tela e compara o preço de cada uma no trade.</p></div>
+<div class="b"><a href="{INSTALADOR}">Baixar para Windows</a><a href="{base}programa/">Como funciona</a></div></aside>"""
+
+
 def busca(base):
     """Campo de busca do topo do menu. Só aparece quando o site.js está ativo."""
     return f"""<div class="busca" data-base="{base}" hidden><label for="q">Buscar no site</label><input id="q" type="search" placeholder="Item, mod ou material" autocomplete="off" spellcheck="false"></div>"""
 
 
-def moldura(base, marca, rotulo, farm, itens):
+def moldura(base, marca, rotulo, farm, itens, no_programa=False):
     """Barra do topo no celular e menu lateral: a parte de cima fica fixa e a lista rola."""
+    link = f'<a class="m baixar" href="{base}programa/"{" aria-current=page" if no_programa else ""}><span><img src="{base}img/preserved-jawbone.webp" alt="" width="40" height="40"></span><div>Overlay de Desecrated<small>Programa para baixar</small></div></a>'
     return f"""<div class="topo"><a href="{marca[0]}">{marca[1]}</a><div><button type="button" popovertarget="menu" data-buscar hidden>Buscar</button><button type="button" popovertarget="menu">Menu</button></div></div>
-<nav id="menu" popover aria-label="{rotulo}"><div class="fixo"><a class="marca" href="{base or './'}">{SITE}</a>{areas(base, farm)}{busca(base)}</div>
+<nav id="menu" popover aria-label="{rotulo}"><div class="fixo"><a class="marca" href="{base or './'}">{SITE}</a>{areas(base, farm)}{busca(base)}{link}</div>
 <div class="achados" hidden><p role="status"></p><ul></ul></div><div class="arvore">{itens}</div></nav>"""
 
 
@@ -71,7 +78,7 @@ def pasta_menu(nome, total, itens, aberta, icone="", chave=""):
     return f'<details data-pasta="{e(chave or nome)}"{" open" if aberta else ""}><summary>{icone}{e(nome)}<small>{total}</small></summary><ul>{itens}</ul></details>'
 
 
-def menu(base, atual=None, secoes=()):
+def menu(base, atual=None, secoes=(), no_programa=False):
     """Menu lateral em cascata: grupo, tipo de item e craft. Tipo com um craft só vira link direto."""
     arvore = {}
     for c in crafts:
@@ -92,8 +99,8 @@ def menu(base, atual=None, secoes=()):
         listas += pasta_menu(g, sum(c["grupo"] == g for c in crafts), partes, atual is not None and atual.get("grupo") == g)
     itens = "".join(item_menu(base, a, [a["icone"], 40, 40], atual, secoes) for a in analises)
     itens = f"<ul>{itens}</ul>" if len(analises) == 1 else pasta_menu("Análises", len(analises), itens, atual in analises)
-    todos = f'<a class="m" href="{base or './'}"{"" if atual else " aria-current=page"}>Todos os crafts</a>'
-    return moldura(base, (base or "./", SITE), "Crafts", False, todos + itens + listas)
+    todos = f'<a class="m" href="{base or './'}"{"" if atual or no_programa else " aria-current=page"}>Todos os crafts</a>'
+    return moldura(base, (base or "./", SITE), "Crafts", False, todos + itens + listas, no_programa)
 
 
 def menu_farm(base, atual=None, secoes=()):
@@ -261,7 +268,7 @@ for c in crafts:
 {credito(c)}
 {dados(c, passos)}</div>
 <div class="item"><img src="../img/{img}" alt="{e(c['item'])}" width="{larg}" height="{alt}"><b>{e(c['item'])}</b><span class="g">{e(c['nota'])}</span>{''.join(f'<span>{e(m)}</span>' for m in c['mods'])}</div></header>
-<main>{html}</main>"""
+{programa("../") if c.get("programa") else ""}<main>{html}</main>"""
     pasta = RAIZ / c["slug"]
     pasta.mkdir(exist_ok=True)
     (pasta / "index.html").write_text(pagina(f"{c['titulo']} | {SITE}", c["resumo"], corpo, "../", f"{URL}{c['slug']}/", menu("../", c, secoes)), "utf-8")
@@ -297,13 +304,19 @@ for a in analises:
     linhas += f"""<li class="linha"><div class="foto"><img src="img/{a['icone']}" alt="" width="112" height="112"></div>
 <div><h3><a href="{a['slug']}/">{e(a['titulo'])}</a></h3><p>{e(a['chamada'])}</p></div>{fatos}</li>"""
 
-overlay = f"""<h2>Programa</h2><ul><li class="linha"><div class="foto"><img src="img/preserved-jawbone.webp" alt="" width="112" height="112"></div>
-<div><h3><a href="{OVERLAY}" target="_blank" rel="noopener">Overlay de Desecrated</a></h3><p>Mostra por cima do jogo quais mods Desecrated valem mais no seu item e compara o preço das três opções do Well of Souls. É gratuito, para Windows.</p></div>
-<div class="b"><a href="{INSTALADOR}">Baixar instalador</a><a href="{OVERLAY}" target="_blank" rel="noopener">Ver no GitHub</a></div></li></ul>"""
-indexa(OVERLAY, "Overlay de Desecrated", "Programa no GitHub", "preserved-jawbone.webp", "programa preço well of souls", "")
+# Página do overlay
+html = (RAIZ / "conteudo/programa.html").read_text("utf-8")
+resumo = "Programa gratuito para Windows que mostra, por cima do Path of Exile 2, quais mods Desecrated valem mais no seu item e quanto vale cada opção do Well of Souls."
+corpo = f"""<header><div><h1>Overlay de Desecrated</h1><p>{resumo}</p>
+<div class="b"><a href="{INSTALADOR}">Baixar para Windows</a><a href="{OVERLAY}" target="_blank" rel="noopener">Ver no GitHub</a></div></div>
+<div class="tela"><img src="../img/overlay-desecrated.webp" alt="Painel do programa com o preço das três opções de uma Heart of the Well: 1 Divine, 200 Exalted e 179 Exalted" width="660" height="690"></div></header>
+<main>{html}</main>"""
+(RAIZ / "programa").mkdir(exist_ok=True)
+(RAIZ / "programa/index.html").write_text(pagina(f"Overlay de Desecrated | {SITE}", resumo, corpo, "../", f"{URL}programa/", menu("../", no_programa=True)), "utf-8")
+indexa("programa/", "Overlay de Desecrated", "Programa para baixar", "preserved-jawbone.webp", "programa overlay baixar download instalador instalar exe windows aplicativo app preço price check well of souls", html)
 desc = "Crafts de Path of Exile 2 explicados em português, etapa por etapa, com ícones do jogo, custos e buscas prontas no trade."
 inicio = f"""<main><section class="abre"><h1>Crafts de Path of Exile 2, etapa por etapa</h1><p>Vídeos e guias da comunidade explicados em português, com os custos e as buscas prontas no trade.</p></section>
-<section class="lista"><h2>Análises</h2><ul>{linhas}</ul>{overlay}{''.join(f'<h2>{e(g)}</h2><ul>{"".join(ls)}</ul>' for g, ls in grupos.items())}</section>
+{programa("")}<section class="lista"><h2>Análises</h2><ul>{linhas}</ul>{''.join(f'<h2>{e(g)}</h2><ul>{"".join(ls)}</ul>' for g, ls in grupos.items())}</section>
 {destaque}</main>"""
 (RAIZ / "index.html").write_text(pagina(f"{SITE} | Path of Exile 2 em português", desc, inicio, "", URL, menu("")), "utf-8")
 

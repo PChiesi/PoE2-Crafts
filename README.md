@@ -45,7 +45,7 @@ O [Guia de Farm](https://pchiesi.github.io/PoE2-Crafts/guia-de-farm/) é uma ár
 | Expedition com pouco investimento | Master T | https://youtu.be/OczmM_Dm9rU |
 | Bat Idol com Strongboxes | Bjotao, com método de R3ci e KingPinUwU | https://youtu.be/wcwNvm-fYxM |
 
-O [Overlay de Desecrated](overlay-desecrated/) é um programa para Windows que compara o preço dos mods Desecrated durante o craft. As instruções estão na pasta dele.
+O [Overlay de Desecrated](overlay-desecrated/) é um programa para Windows que compara o preço dos mods Desecrated durante o craft. As instruções estão na pasta dele. A página dele no site é `programa/`, com o texto em `conteudo/programa.html`, e `"programa": true` em um craft mostra a chamada no topo da página.
 
 Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as imagens dos itens pertencem à Grinding Gear Games. As fontes Alegreya usam a licença SIL OFL (veja `fontes/`).
 

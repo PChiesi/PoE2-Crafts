@@ -1212,6 +1212,7 @@
   },
   {
     "slug": "heart-of-the-well",
+    "programa": true,
     "grupo": "Joias",
     "tipo": [
       "Diamond"
