@@ -12,8 +12,8 @@ Marcadores aceitos no texto: {{t 9:42}} liga ao minuto do vídeo,
 {{img nome|legenda}} mostra img/farm/nome.webp e {{anim nome|legenda}} mostra a
 animação, com nome-parado.webp para quem desativou movimento.
 """
-import json, re, struct
-from html import escape as e
+import json, re, struct, unicodedata, zlib
+from html import escape as e, unescape
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
@@ -23,6 +23,17 @@ OVERLAY = "https://github.com/PChiesi/PoE2-Crafts/tree/main/overlay-desecrated"
 crafts = json.loads((RAIZ / "conteudo/crafts.json").read_text("utf-8"))
 farms = json.loads((RAIZ / "conteudo/farm.json").read_text("utf-8"))
 analises = json.loads((RAIZ / "conteudo/analises.json").read_text("utf-8"))
+
+# Tipos de item: a ordem deles no menu e na página inicial, e outras palavras que a busca aceita.
+# As joias ficam separadas pela cor, e uma joia de várias cores aparece em cada uma.
+TIPOS = {
+    "Adagas": "arma dagger faca kris", "Espadas": "arma sword", "Maças": "arma mace martelo", "Crossbows": "arma besta", "Wands": "arma varinha", "Sceptres": "arma cetro",
+    "Peitorais": "peito body armour armadura", "Elmos": "armadura capacete helmet", "Luvas": "armadura gloves",
+    "Amuletos": "amulet colar", "Anéis": "anel ring",
+    "Sapphire": "joia safira azul jewel", "Emerald": "joia esmeralda verde jewel", "Ruby": "joia rubi vermelha jewel", "Diamond": "joia diamante jewel",
+}
+CORES = {t: [f"{t.lower()}.webp", 40, 40] for t in ("Sapphire", "Emerald", "Ruby")}
+crafts.sort(key=lambda c: list(TIPOS).index(c["tipo"][0]))
 
 RODAPE = """<footer><p>Os crafts são dos autores creditados em cada página. Este site só organiza os passos em português, com buscas prontas no trade.</p>
 <p>Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as imagens dos itens pertencem à Grinding Gear Games.</p></footer>"""
@@ -35,24 +46,53 @@ def areas(base, farm):
     return f'<div class="areas"><a href="{base or './'}"{c}>Crafts</a><a href="{base}guia-de-farm/"{f}>Guia de Farm</a></div>'
 
 
+def busca(base):
+    """Campo de busca do topo do menu. Só aparece quando o site.js está ativo."""
+    return f"""<div class="busca" data-base="{base}" hidden><label for="q">Buscar no site</label><input id="q" type="search" placeholder="Item, mod ou material" autocomplete="off" spellcheck="false"></div>"""
+
+
+def moldura(base, marca, rotulo, farm, itens):
+    """Barra do topo no celular e menu lateral: a parte de cima fica fixa e a lista rola."""
+    return f"""<div class="topo"><a href="{marca[0]}">{marca[1]}</a><div><button type="button" popovertarget="menu" data-buscar hidden>Buscar</button><button type="button" popovertarget="menu">Menu</button></div></div>
+<nav id="menu" popover aria-label="{rotulo}"><div class="fixo"><a class="marca" href="{base or './'}">{SITE}</a>{areas(base, farm)}{busca(base)}</div>
+<div class="achados" hidden><p role="status"></p><ul></ul></div><div class="arvore">{itens}</div></nav>"""
+
+
+def item_menu(base, x, icone, atual, secoes):
+    """Um link do menu. Na página aberta, leva junto os atalhos dela."""
+    img, larg, alt = icone
+    sub = "".join(f'<li><a href="#{i}">{t.split(',')[0]}</a></li>' for i, t in secoes) if x is atual else ""
+    return f'<li><a class="m" href="{base}{x["slug"]}/"{" aria-current=page" if x is atual else ""}><span><img src="{base}img/{img}" alt="" width="{larg}" height="{alt}"></span>{e(x["menu"])}</a>{f"<ul>{sub}</ul>" if sub else ""}</li>'
+
+
+def pasta_menu(nome, total, itens, aberta, icone="", chave=""):
+    """Um nível do menu que abre e fecha."""
+    return f'<details data-pasta="{e(chave or nome)}"{" open" if aberta else ""}><summary>{icone}{e(nome)}<small>{total}</small></summary><ul>{itens}</ul></details>'
+
+
 def menu(base, atual=None, secoes=()):
-    """Menu lateral: análises, crafts por grupo e, na página aberta, os atalhos dela."""
-    grupos = {}
-    for a in analises:
-        aqui = a is atual
-        sub = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in secoes) if aqui else ""
-        grupos.setdefault("Análises", []).append(
-            f'<li><a class="m" href="{base}{a["slug"]}/"{" aria-current=page" if aqui else ""}><span><img src="{base}img/{a["icone"]}" alt="" width="40" height="40"></span>{e(a["menu"])}</a>{f"<ul>{sub}</ul>" if sub else ""}</li>')
+    """Menu lateral em cascata: grupo, tipo de item e craft. Tipo com um craft só vira link direto."""
+    arvore = {}
     for c in crafts:
-        img, larg, alt = c["icone"]
-        aqui = c is atual
-        sub = "".join(f'<li><a href="#{i}">{t.split(',')[0]}</a></li>' for i, t in secoes) if aqui else ""
-        grupos.setdefault(c["grupo"], []).append(
-            f'<li><a class="m" href="{base}{c["slug"]}/"{" aria-current=page" if aqui else ""}><span><img src="{base}img/{img}" alt="" width="{larg}" height="{alt}"></span>{e(c["menu"])}</a>{f"<ul>{sub}</ul>" if sub else ""}</li>')
-    listas = "".join(f"<h2>{e(g)}</h2><ul>{''.join(ls)}</ul>" for g, ls in grupos.items())
-    inicio = "" if atual else " aria-current=page"
-    return f"""<div class="topo"><a href="{base or './'}">{SITE}</a><button type="button" popovertarget="menu">Menu</button></div>
-<nav id="menu" popover aria-label="Crafts"><a class="marca" href="{base or './'}">{SITE}</a>{areas(base, False)}<a class="m" href="{base or './'}"{inicio}>Todos os crafts</a>{listas}</nav>"""
+        for t in c["tipo"]:
+            arvore.setdefault(c["grupo"], {}).setdefault(t, []).append(c)
+    listas = ""
+    for g, tipos in arvore.items():
+        partes = ""
+        for t, cs in tipos.items():
+            # Uma joia de várias cores só fica marcada e com os atalhos na primeira cor
+            itens = "".join(item_menu(base, c, CORES.get(t, c["icone"]), atual if t == c["tipo"][0] else None, secoes) for c in cs)
+            if len(cs) == 1:
+                partes += itens
+                continue
+            img, larg, alt = CORES.get(t, cs[0]["icone"])
+            foto = f'<span><img src="{base}img/{img}" alt="" width="{larg}" height="{alt}"></span>'
+            partes += f'<li>{pasta_menu(t, len(cs), itens, any(c is atual for c in cs) and atual["tipo"][0] == t, foto, f"{g}/{t}")}</li>'
+        listas += pasta_menu(g, sum(c["grupo"] == g for c in crafts), partes, atual is not None and atual.get("grupo") == g)
+    itens = "".join(item_menu(base, a, [a["icone"], 40, 40], atual, secoes) for a in analises)
+    itens = f"<ul>{itens}</ul>" if len(analises) == 1 else pasta_menu("Análises", len(analises), itens, atual in analises)
+    todos = f'<a class="m" href="{base or './'}"{"" if atual else " aria-current=page"}>Todos os crafts</a>'
+    return moldura(base, (base or "./", SITE), "Crafts", False, todos + itens + listas)
 
 
 def menu_farm(base, atual=None, secoes=()):
@@ -61,8 +101,24 @@ def menu_farm(base, atual=None, secoes=()):
     itens = "".join(
         f'<li><a class="m" href="{raiz}{g["slug"]}/"{" aria-current=page" if g is atual else ""}>{e(g["menu"])}</a>'
         + (f'<ul>{"".join(f"<li><a href=#{i}>{t}</a></li>" for i, t in secoes)}</ul>' if g is atual else "") + "</li>" for g in farms)
-    return f"""<div class="topo"><a href="{raiz}">Guia de Farm</a><button type="button" popovertarget="menu">Menu</button></div>
-<nav id="menu" popover aria-label="Guia de Farm"><a class="marca" href="{base}">{SITE}</a>{areas(base, True)}<a class="m" href="{raiz}"{"" if atual else " aria-current=page"}>Todos os farms</a><h2>Farms</h2><ul>{itens}</ul></nav>"""
+    todos = f'<a class="m" href="{raiz}"{"" if atual else " aria-current=page"}>Todos os farms</a>'
+    return moldura(base, (raiz, "Guia de Farm"), "Guia de Farm", True, f"{todos}<h2>Farms</h2><ul>{itens}</ul>")
+
+
+def limpa(texto):
+    """Texto sem marcação, acento nem pontuação, como a busca compara. O site.js faz o mesmo com o que é digitado."""
+    texto = unicodedata.normalize("NFD", unescape(re.sub(r"<.*?>", " ", texto)).lower())
+    return " ".join(re.findall(r"[a-z0-9]+", "".join(c for c in texto if not unicodedata.combining(c))))
+
+
+indice = []
+
+
+def indexa(url, titulo, onde, icone, chaves, texto):
+    """Guarda a página no índice da busca (busca.json). No texto, cada palavra entra uma vez."""
+    t, k = limpa(titulo), limpa(chaves)
+    ja = set(f"{t} {k}".split())
+    indice.append({"u": url, "t": titulo, "o": onde, "i": icone, "n": t, "k": k, "x": " ".join(sorted(set(limpa(texto).split()) - ja))})
 
 
 def tamanho(nome):
@@ -96,6 +152,11 @@ def marcadores(html, video):
     return html
 
 
+def versao(nome):
+    """Muda com o conteúdo do arquivo, para ninguém abrir a página nova com o CSS ou JS antigo do cache."""
+    return f"{zlib.crc32((RAIZ / nome).read_bytes()):x}"
+
+
 def pagina(titulo, desc, corpo, base, url, lateral, rodape=RODAPE):
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -103,12 +164,12 @@ def pagina(titulo, desc, corpo, base, url, lateral, rodape=RODAPE):
 <meta name="description" content="{e(desc)}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{URL}img/capa.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{base}img/gold-ring.png"><link rel="stylesheet" href="{base}site.css"></head><body>
+<link rel="icon" href="{base}img/gold-ring.png"><link rel="stylesheet" href="{base}site.css?v={versao("site.css")}"></head><body>
 {lateral}
 <div class="pagina">
 {corpo}
 {rodape}</div>
-<script src="{base}site.js"></script>
+<script src="{base}site.js?v={versao("site.js")}"></script>
 </body></html>
 """
 
@@ -204,6 +265,8 @@ for c in crafts:
     pasta.mkdir(exist_ok=True)
     (pasta / "index.html").write_text(pagina(f"{c['titulo']} | {SITE}", c["resumo"], corpo, "../", f"{URL}{c['slug']}/", menu("../", c, secoes)), "utf-8")
 
+    indexa(f"{c['slug']}/", c["titulo"], " e ".join(c["tipo"]) if len(c["tipo"]) < 3 else "Joias de três cores", c["icone"][0],
+           " ".join([c["menu"], c["item"], c["autor"], *c["tipo"], *(TIPOS[t] for t in c["tipo"]), *c["mods"]]), f"{c['resumo']} {c['chamada']} {html}")
     grupos.setdefault(c["grupo"], []).append(f"""<li class="linha"><div class="foto"><img src="img/{img}" alt="" width="{larg}" height="{alt}"></div>
 <div><h3><a href="{c['slug']}/">{e(c['titulo'])}</a></h3><p>{e(c['chamada'])}</p><p class="autor">{autoria(c)}, <a href="{c['video']}" target="_blank" rel="noopener">{f"guia no {e(c['fonte'])}" if "fonte" in c else "vídeo no YouTube"}</a></p></div>
 <div>{mini(c)}{dados(c, passos)}</div></li>""")
@@ -229,12 +292,14 @@ for a in analises:
 <main>{html}</main>"""
     (RAIZ / a["slug"]).mkdir(exist_ok=True)
     (RAIZ / a["slug"] / "index.html").write_text(pagina(f"{a['titulo']} | {SITE}", a["resumo"], corpo, "../", f"{URL}{a['slug']}/", menu("../", a, secoes)), "utf-8")
+    indexa(f"{a['slug']}/", a["titulo"], "Análise", a["icone"], a["menu"], f"{a['resumo']} {a['chamada']} {html}")
     linhas += f"""<li class="linha"><div class="foto"><img src="img/{a['icone']}" alt="" width="112" height="112"></div>
 <div><h3><a href="{a['slug']}/">{e(a['titulo'])}</a></h3><p>{e(a['chamada'])}</p></div>{fatos}</li>"""
 
 overlay = f"""<h2>Programa</h2><ul><li class="linha"><div class="foto"><img src="img/preserved-jawbone.webp" alt="" width="112" height="112"></div>
 <div><h3><a href="{OVERLAY}" target="_blank" rel="noopener">Overlay de Desecrated</a></h3><p>Mostra por cima do jogo quais mods Desecrated valem mais no seu item e compara o preço das três opções do Well of Souls. É gratuito, para Windows.</p></div>
 <div class="b"><a href="{OVERLAY}" target="_blank" rel="noopener">Ver no GitHub</a></div></li></ul>"""
+indexa(OVERLAY, "Overlay de Desecrated", "Programa no GitHub", "preserved-jawbone.webp", "programa preço well of souls", "")
 desc = "Crafts de Path of Exile 2 explicados em português, etapa por etapa, com ícones do jogo, custos e buscas prontas no trade."
 inicio = f"""<main><section class="abre"><h1>Crafts de Path of Exile 2, etapa por etapa</h1><p>Vídeos e guias da comunidade explicados em português, com os custos e as buscas prontas no trade.</p></section>
 <section class="lista"><h2>Análises</h2><ul>{linhas}</ul>{overlay}{''.join(f'<h2>{e(g)}</h2><ul>{"".join(ls)}</ul>' for g, ls in grupos.items())}</section>
@@ -256,10 +321,12 @@ for g in farms:
     pasta = RAIZ / "guia-de-farm" / g["slug"]
     pasta.mkdir(parents=True, exist_ok=True)
     (pasta / "index.html").write_text(pagina(f"{g['titulo']} | Guia de Farm", g["resumo"], corpo, "../../", f"{URL}guia-de-farm/{g['slug']}/", menu_farm("../../", g, secoes), RODAPE_FARM), "utf-8")
+    indexa(f"guia-de-farm/{g['slug']}/", g["titulo"], "Guia de Farm", "", f"farm {g['menu']} {g['autor']}", f"{g['resumo']} {g['chamada']} {html}")
     linhas += f"""<li class="linha larga"><div class="foto"><img src="../img/farm/{g['capa']}" alt="" width="{larg}" height="{alt}"></div>
 <div><h3><a href="{g['slug']}/">{e(g['titulo'])}</a></h3><p>{e(g['chamada'])}</p><p class="autor">Farm de {e(g['autor'])}, <a href="{g['video']}" target="_blank" rel="noopener">vídeo no YouTube</a></p></div>{fatos}</li>"""
 desc = "Guias de farm de Path of Exile 2 em português, passo a passo, com imagens e animações das mecânicas."
 corpo = f"""<main><section class="abre"><h1>Guia de Farm</h1><p>Estratégias da comunidade para ganhar moeda, explicadas passo a passo, com imagens e animações das mecânicas.</p></section>
 <section class="lista"><ul>{linhas}</ul></section></main>"""
 (RAIZ / "guia-de-farm/index.html").write_text(pagina(f"Guia de Farm | {SITE}", desc, corpo, "../", f"{URL}guia-de-farm/", menu_farm("../"), RODAPE_FARM), "utf-8")
+(RAIZ / "busca.json").write_text(json.dumps(indice, ensure_ascii=False, separators=(",", ":")), "utf-8")
 print(f"{len(analises)} análises, {len(crafts)} crafts e {len(farms)} farms gerados")

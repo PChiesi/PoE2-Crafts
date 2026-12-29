@@ -23,6 +23,9 @@
     ],
     "atualizado": "25/12/2026",
     "grupo": "Armas",
+    "tipo": [
+      "Wands"
+    ],
     "menu": "Wand para caster",
     "icone": [
       "dueling-wand.webp",
@@ -53,6 +56,9 @@
   {
     "slug": "espada-uma-mao",
     "grupo": "Armas",
+    "tipo": [
+      "Espadas"
+    ],
     "menu": "Espada de uma mão",
     "icone": [
       "kalguuran-shortsword.webp",
@@ -120,6 +126,9 @@
   {
     "slug": "espada-duas-maos",
     "grupo": "Armas",
+    "tipo": [
+      "Espadas"
+    ],
     "menu": "Espada de duas mãos",
     "icone": [
       "greatsword.webp",
@@ -179,6 +188,9 @@
   {
     "slug": "maca-duas-maos",
     "grupo": "Armas",
+    "tipo": [
+      "Maças"
+    ],
     "menu": "Maça de duas mãos",
     "icone": [
       "massive-greathammer.webp",
@@ -244,6 +256,9 @@
   {
     "slug": "crossbow-incendiary-shot",
     "grupo": "Armas",
+    "tipo": [
+      "Crossbows"
+    ],
     "menu": "Crossbow de Incendiary Shot",
     "icone": [
       "extravagant-crossbow.webp",
@@ -309,6 +324,9 @@
   {
     "slug": "maca-thorns-marauding-mace",
     "grupo": "Armas",
+    "tipo": [
+      "Maças"
+    ],
     "menu": "Maça de uma mão para Thorns",
     "icone": [
       "marauding-mace.webp",
@@ -353,6 +371,9 @@
   {
     "slug": "adaga-fisica",
     "grupo": "Armas",
+    "tipo": [
+      "Adagas"
+    ],
     "menu": "Adaga física",
     "icone": [
       "spectral-kris.webp",
@@ -419,6 +440,9 @@
   {
     "slug": "adagas-ornate-plate",
     "grupo": "Armas",
+    "tipo": [
+      "Adagas"
+    ],
     "menu": "Adagas de Ambush",
     "icone": [
       "ornate-knife.webp",
@@ -478,6 +502,9 @@
   {
     "slug": "sceptre-minions",
     "grupo": "Armas",
+    "tipo": [
+      "Sceptres"
+    ],
     "menu": "Sceptre de minions",
     "icone": [
       "rattling-sceptre.webp",
@@ -521,6 +548,9 @@
   {
     "slug": "slipstrike-vest-evasion",
     "grupo": "Armaduras",
+    "tipo": [
+      "Peitorais"
+    ],
     "menu": "Peitoral com 3.000 de Evasion",
     "icone": [
       "slipstrike-vest.webp",
@@ -596,6 +626,9 @@
   {
     "slug": "vile-robe-energy-shield",
     "grupo": "Armaduras",
+    "tipo": [
+      "Peitorais"
+    ],
     "menu": "Robe com 740 de Energy Shield",
     "icone": [
       "vile-robe.webp",
@@ -661,6 +694,9 @@
   {
     "slug": "luvas-2-projectile",
     "grupo": "Armaduras",
+    "tipo": [
+      "Luvas"
+    ],
     "menu": "Luvas +2 Projectile",
     "icone": [
       "secured-wraps.webp",
@@ -721,6 +757,9 @@
   {
     "slug": "elmo-500-energy-shield",
     "grupo": "Armaduras",
+    "tipo": [
+      "Elmos"
+    ],
     "menu": "Elmo com 500 de Energy Shield",
     "icone": [
       "ancestral-tiara.webp",
@@ -771,6 +810,9 @@
   {
     "slug": "robe-heart-of-ice",
     "grupo": "Armaduras",
+    "tipo": [
+      "Peitorais"
+    ],
     "menu": "Robe com Heart of Ice",
     "icone": [
       "vile-robe.webp",
@@ -823,6 +865,9 @@
   {
     "slug": "peitoral-armour",
     "grupo": "Armaduras",
+    "tipo": [
+      "Peitorais"
+    ],
     "menu": "Abyssal Cuirass com Armour",
     "icone": [
       "abyssal-cuirass.webp",
@@ -916,6 +961,9 @@
   {
     "slug": "amuleto-4-spirit",
     "grupo": "Anéis e amuletos",
+    "tipo": [
+      "Amuletos"
+    ],
     "menu": "Amuleto +4 com Spirit",
     "icone": [
       "gold-amulet.webp",
@@ -967,6 +1015,9 @@
   {
     "slug": "amuleto-3-spirit",
     "grupo": "Anéis e amuletos",
+    "tipo": [
+      "Amuletos"
+    ],
     "menu": "Amuleto +3 com Spirit",
     "icone": [
       "gold-amulet.webp",
@@ -1030,6 +1081,9 @@
     ],
     "atualizado": "25/12/2026",
     "grupo": "Anéis e amuletos",
+    "tipo": [
+      "Anéis"
+    ],
     "menu": "Anel com Item Rarity",
     "icone": [
       "gold-ring.png",
@@ -1086,6 +1140,11 @@
     ],
     "etapas": "4 na Emerald, e o mesmo nas outras duas",
     "grupo": "Joias",
+    "tipo": [
+      "Emerald",
+      "Sapphire",
+      "Ruby"
+    ],
     "autor": "ChibaTTV",
     "adaptado": "Método do ChibaTTV, com os mods mais usados no poe.ninja",
     "video": "https://youtu.be/-fKY1DVyGlM",
@@ -1130,6 +1189,9 @@
       "Gain 1 Rage on Melee Hit"
     ],
     "grupo": "Joias",
+    "tipo": [
+      "Ruby"
+    ],
     "autor": "ChibaTTV",
     "adaptado": "Método do ChibaTTV, com os mods mais usados no poe.ninja",
     "video": "https://youtu.be/-fKY1DVyGlM",
@@ -1151,6 +1213,9 @@
   {
     "slug": "heart-of-the-well",
     "grupo": "Joias",
+    "tipo": [
+      "Diamond"
+    ],
     "menu": "Heart of the Well",
     "icone": [
       "heart-of-the-well.webp",
@@ -1211,6 +1276,9 @@
   {
     "slug": "joia-energy-shield",
     "grupo": "Joias",
+    "tipo": [
+      "Sapphire"
+    ],
     "menu": "Joia de Energy Shield",
     "icone": [
       "sapphire.webp",
@@ -1255,6 +1323,9 @@
   {
     "slug": "joia-minions",
     "grupo": "Joias",
+    "tipo": [
+      "Sapphire"
+    ],
     "menu": "Joia de minions",
     "icone": [
       "sapphire.webp",
@@ -1306,6 +1377,9 @@
   {
     "slug": "emerald-projetil",
     "grupo": "Joias",
+    "tipo": [
+      "Emerald"
+    ],
     "menu": "Emerald para projétil",
     "icone": [
       "emerald.webp",
@@ -1358,6 +1432,10 @@
   {
     "slug": "joias-putrefaction",
     "grupo": "Joias",
+    "tipo": [
+      "Sapphire",
+      "Emerald"
+    ],
     "menu": "Joias com Putrefaction",
     "icone": [
       "omen-of-putrefaction.webp",
@@ -1402,6 +1480,9 @@
   {
     "slug": "time-lost-sapphire-raio",
     "grupo": "Joias",
+    "tipo": [
+      "Sapphire"
+    ],
     "menu": "Time-Lost de minions",
     "icone": [
       "time-lost-sapphire.webp",
@@ -1453,6 +1534,11 @@
   {
     "slug": "joias-fubgun",
     "grupo": "Joias",
+    "tipo": [
+      "Sapphire",
+      "Emerald",
+      "Ruby"
+    ],
     "menu": "Joias da build do Fubgun",
     "icone": [
       "sapphire.webp",

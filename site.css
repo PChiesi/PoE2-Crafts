@@ -20,19 +20,55 @@ img{max-width:100%}
 footer{background:var(--deep);font-size:16px;color:#c9c6e6}
 
 /* Menu lateral. No celular ele vira um painel que abre pelo botão Menu. */
-#menu{all:unset;box-sizing:border-box;display:block;position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--deep);border-right:1px solid var(--line);padding:26px 14px}
+#menu{all:unset;box-sizing:border-box;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;background:var(--deep);border-right:1px solid var(--line)}
+[hidden]{display:none!important}
+.fixo{padding:24px 14px 14px;border-bottom:1px solid var(--line)}
+.arvore,.achados{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:12px 14px 26px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 #menu ul{list-style:none;margin:0;padding:0}
 #menu a{color:var(--ink);text-decoration:none}
 #menu h2{font:700 21px "Alegreya SC",serif;color:var(--gold);margin:24px 10px 6px}
-#menu .marca{display:block;font:700 31px/1 "Alegreya SC",serif;margin:0 10px 20px}
+#menu .marca{display:block;font:700 31px/1 "Alegreya SC",serif;margin:0 10px 18px}
 .m{display:flex;align-items:center;gap:12px;min-height:48px;padding:5px 10px;border-radius:4px;line-height:1.2}
 .m span{flex:0 0 40px;display:grid;place-items:center}
-.m:hover,#menu ul ul a:hover{background:#262158}
+.m:hover,#menu li>.m+ul a:hover{background:#262158}
 .m[aria-current]{background:#332d73;font-weight:700}
-#menu ul ul{margin:4px 0 8px 29px;border-left:2px solid var(--line)}
-#menu ul ul a{display:flex;align-items:center;min-height:36px;padding:2px 10px 2px 30px;font-size:17px;color:#d6d3f5}
+#menu li>.m+ul{margin:4px 0 8px 29px;border-left:2px solid var(--line)}
+#menu li>.m+ul a{display:flex;align-items:center;min-height:36px;padding:2px 10px 2px 18px;font-size:17px;color:#d6d3f5}
+
+/* Cascata: grupo, tipo de item e craft */
+summary{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 10px;border-radius:4px;line-height:1.2;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:#262158}
+summary:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+summary span{flex:0 0 40px;display:grid;place-items:center}
+summary small{margin-left:auto;font:500 16px "Alegreya Sans",sans-serif;font-variant-numeric:tabular-nums;color:#c9c6e6}
+summary::after{content:"";flex:none;width:8px;height:8px;margin:0 3px;border:solid var(--blue);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+details[open]>summary::after{transform:translateY(-2px) rotate(45deg)}
+.arvore>details>summary{min-height:50px;font:700 22px "Alegreya SC",serif;color:var(--gold)}
+.arvore>details{border-top:1px solid #322d6b}
+.arvore>ul{margin-bottom:8px!important}
+#menu details[open]>ul{padding-bottom:8px}
+#menu li details>ul{margin-left:29px;padding-bottom:4px;border-left:2px solid var(--line)}
+#menu li details .m{gap:8px;padding-left:12px;font-size:17px}
+#menu li details .m span{display:none}
+#menu li details li>.m+ul{margin-left:12px}
+@media(prefers-reduced-motion:no-preference){
+.anima{interpolate-size:allow-keywords}
+.anima summary::after{transition:transform .2s}
+.anima details::details-content{height:0;overflow-y:clip;transition:height .22s ease-out,content-visibility .22s allow-discrete}
+.anima details[open]::details-content{height:auto}}
+
+/* Busca */
+.busca{margin:14px 10px 0}
+.busca label{display:block;font-size:16px;color:#c9c6e6;margin-bottom:4px}
+.busca input{width:100%;min-height:44px;padding:6px 12px;font:18px "Alegreya Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid #7a75c4;border-radius:4px}
+.busca input::placeholder{color:#b9b6d6;opacity:1}
+.achados p{margin:0 10px 8px;font-size:16px;color:#c9c6e6}
+.achados .m{padding-block:8px}
+.achados .m img{max-width:40px;max-height:40px}
+.achados small{display:block;margin-top:2px;font-size:15px;font-weight:400;color:#c9c6e6}
 .topo{display:none}
-.areas{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 10px 18px}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 10px}
 #menu .areas a{display:grid;place-items:center;min-height:44px;border-radius:4px;box-shadow:inset 0 0 0 1px var(--line);font-size:17px;text-align:center}
 #menu .areas a:hover{background:#262158}
 #menu .areas a[aria-current]{background:var(--gold);color:#1a1433;font-weight:700;box-shadow:none}
@@ -158,9 +194,11 @@ dt{color:var(--blue)}dd{margin:0}
 body{display:block}section{scroll-margin-top:64px}
 .topo{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;background:var(--deep);border-bottom:1px solid var(--line);padding:6px 16px}
 .topo a{font:700 25px "Alegreya SC",serif;color:var(--ink);text-decoration:none;padding:6px 0}
-.topo button{font:700 18px "Alegreya Sans",sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--gold);color:#1a1433;cursor:pointer}
+.topo button{font:700 18px "Alegreya Sans",sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:var(--gold);color:#1a1433;cursor:pointer}
+.topo [data-buscar]{background:none;color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold)}
 #menu{display:none;position:fixed;inset:0 auto 0 0;width:min(320px,86vw);height:100dvh}
-#menu:popover-open{display:block}#menu::backdrop{background:#0009}}
+.topo div{display:flex;gap:8px}
+#menu:popover-open{display:flex}#menu::backdrop{background:#0009}}
 @media(max-width:600px){.linha.larga{grid-template-columns:1fr}.linha.larga .foto{justify-items:start}table{font-size:16px}.p img{max-width:32px;max-height:32px}.linha{grid-template-columns:64px 1fr;gap:10px 16px}.foto img{max-height:92px}.linha>:nth-child(3){grid-column:1/-1}.chance p b{font-size:62px}.mini p b{font-size:28px}.conta li{grid-template-columns:1fr auto;gap:10px 16px}.conta .barra{grid-column:1/-1;margin:6px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 

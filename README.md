@@ -53,9 +53,9 @@ Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as image
 
 1. Crie `conteudo/<slug>.html` com as buscas, as etapas e os custos, no formato dos que já existem. As buscas usam sempre Instant Buyout e não têm preço máximo.
 2. Coloque os ícones em `img/`.
-3. Descreva o craft em `conteudo/crafts.json`, com o autor e o link da fonte em `video`. Se a fonte for um guia em texto, preencha também `fonte` com o nome do site, como `Maxroll`. O campo `grupo` diz em que parte do menu lateral ele aparece, e `"destaque": true` escolhe o craft da régua da página inicial.
+3. Descreva o craft em `conteudo/crafts.json`, com o autor e o link da fonte em `video`. Se a fonte for um guia em texto, preencha também `fonte` com o nome do site, como `Maxroll`. O campo `grupo` diz em que parte do menu lateral ele aparece, e `tipo` é a lista de tipos de item dentro dela, com os nomes de `TIPOS` do `gerar.py`. Joia usa a cor (`Sapphire`, `Emerald` ou `Ruby`), e uma joia de várias cores leva todas, com a principal primeiro. Tipo novo entra em `TIPOS`. Já `"destaque": true` escolhe o craft da régua da página inicial.
 4. Preencha `chance` no mesmo arquivo. Em `sorte`, liste só as etapas que dependem de sorte, cada uma com `etapa` (número), `texto`, `pct`, `conta` (de onde vem o número), `falha` (`repete` se dá para tentar de novo na mesma peça, `perde` se não dá) e, se for o caso, `estimativa: true`. Use a quantidade de material da tabela de custo. O total é multiplicado pelo `gerar.py`: vermelho abaixo de 25%, amarelo até 59% e verde a partir de 60%.
-5. Rode `python3 gerar.py` e suba o resultado. Não edite os `index.html` à mão.
+5. Rode `python3 gerar.py` e suba o resultado, que inclui o `busca.json`, o índice da busca do site. Não edite os `index.html` à mão.
 
 Se o método é de um autor, mas os mods são outros, preencha `adaptado` com o texto do crédito.
 
