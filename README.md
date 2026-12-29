@@ -59,6 +59,12 @@ Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as image
 
 Se o método é de um autor, mas os mods são outros, preencha `adaptado` com o texto do crédito.
 
+Regras das buscas no trade:
+
+- Sempre em Instant Buyout (`securable`) e sem preço máximo.
+- Sempre sem item craftado: um grupo `not` com `pseudo.pseudo_number_of_crafted_mods` (mínimo 1). A exceção é o preço da peça pronta quando o mod que ela precisa ter só existe craftado.
+- Resistência nunca com `pseudo.*`, que também soma as runas dos soquetes. Use os ids `explicit`, `fractured` e `desecrated`, em um grupo `count` ou `weight`.
+
 ## Adicionar uma análise
 
 1. Crie `conteudo/analises/<slug>.html`. Cada parte é uma `<section id="...">` que começa com `<h2>`. Uma barra de uso é uma `<table class="uso">` com `<i style="--u:41%"></i>` na primeira célula.
