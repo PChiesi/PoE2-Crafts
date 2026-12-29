@@ -1,14 +1,17 @@
 const fs = require('fs');
 const path = require('path');
-const { app, BrowserWindow, Menu, Tray, clipboard, desktopCapturer, globalShortcut, ipcMain, nativeImage, net, screen } = require('electron');
+const { app, BrowserWindow, Menu, Tray, clipboard, desktopCapturer, globalShortcut, ipcMain, nativeImage, net, screen, shell } = require('electron');
 const { parseItem, possibleMods, readReveal } = require('./mods');
 const { Trade, Cancelled } = require('./trade');
 const ocr = require('./ocr');
 
 const ROOT = path.join(__dirname, '..');
-const CACHE = path.join(ROOT, 'cache', 'precos.json');
+const DIR = app.isPackaged ? app.getPath('userData') : ROOT; // instalado, uma atualização apagaria o que ficasse na pasta do programa
+const CONFIG = path.join(DIR, 'config.json');
+const CACHE = path.join(DIR, 'cache', 'precos.json');
 const WIDTH = 440; const HEIGHT = 680;
-const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
+if (!fs.existsSync(CONFIG)) { fs.mkdirSync(DIR, { recursive: true }); fs.copyFileSync(path.join(ROOT, 'config.json'), CONFIG); }
+const config = JSON.parse(fs.readFileSync(CONFIG, 'utf8'));
 
 let win; let tray; let trade; let lastItem = null;
 let job = 0; // cada tecla cancela a consulta anterior
@@ -99,11 +102,12 @@ else app.whenReady().then(async () => {
     { label: `Mods do item copiado: ${config.teclaMods}`, enabled: false },
     { label: `Comparar as três opções: ${config.teclaRevelacao}`, enabled: false },
     { type: 'separator' },
+    { label: 'Trocar teclas ou liga', click: () => shell.openPath(CONFIG) },
     { label: 'Sair', click: () => app.quit() },
   ]));
   ocr.warmUp().catch(() => {}); // se falhar aqui, tenta de novo na revelação
   show('auto');
-  if (failed.length) send('erro', { message: `Outro programa já usa ${failed.join(' e ')}. Troque a tecla no arquivo config.json e abra o overlay de novo.` });
+  if (failed.length) send('erro', { message: `Outro programa já usa ${failed.join(' e ')}. Clique com o botão direito no losango ao lado do relógio, escolha "Trocar teclas ou liga" e abra o overlay de novo.` });
   else send('inicio', { keys: [config.teclaMods, config.teclaRevelacao] });
 });
 

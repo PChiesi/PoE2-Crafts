@@ -6,10 +6,12 @@
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
-    "test": "node --test"
+    "test": "node --test",
+    "instalador": "electron-builder --win nsis --publish never"
   },
   "devDependencies": {
-    "electron": "^40.10.6"
+    "electron": "^40.10.6",
+    "electron-builder": "^26.18.0"
   },
   "dependencies": {
     "@tesseract.js-data/eng": "^1.0.0",
@@ -17,5 +19,32 @@
   },
   "allowScripts": {
     "electron@40.10.6": true
+  },
+  "author": "PoE2 Crafts",
+  "build": {
+    "appId": "poe2crafts.overlay-desecrated",
+    "productName": "Overlay de Desecrated",
+    "asar": false,
+    "electronLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "files": [
+      "src",
+      "ui",
+      "data",
+      "terceiros",
+      "config.json"
+    ],
+    "win": {
+      "icon": "icone.png"
+    },
+    "nsis": {
+      "artifactName": "Instalar-Overlay-de-Desecrated.${ext}",
+      "installerLanguages": [
+        "pt_BR"
+      ],
+      "language": "1046"
+    }
   }
 }

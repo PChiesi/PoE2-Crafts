@@ -20,6 +20,7 @@ RAIZ = Path(__file__).resolve().parent
 URL = "https://pchiesi.github.io/PoE2-Crafts/"
 SITE = "PoE2 Crafts"
 OVERLAY = "https://github.com/PChiesi/PoE2-Crafts/tree/main/overlay-desecrated"
+INSTALADOR = "https://github.com/PChiesi/PoE2-Crafts/releases/latest/download/Instalar-Overlay-de-Desecrated.exe"
 crafts = json.loads((RAIZ / "conteudo/crafts.json").read_text("utf-8"))
 farms = json.loads((RAIZ / "conteudo/farm.json").read_text("utf-8"))
 analises = json.loads((RAIZ / "conteudo/analises.json").read_text("utf-8"))
@@ -298,7 +299,7 @@ for a in analises:
 
 overlay = f"""<h2>Programa</h2><ul><li class="linha"><div class="foto"><img src="img/preserved-jawbone.webp" alt="" width="112" height="112"></div>
 <div><h3><a href="{OVERLAY}" target="_blank" rel="noopener">Overlay de Desecrated</a></h3><p>Mostra por cima do jogo quais mods Desecrated valem mais no seu item e compara o preço das três opções do Well of Souls. É gratuito, para Windows.</p></div>
-<div class="b"><a href="{OVERLAY}" target="_blank" rel="noopener">Ver no GitHub</a></div></li></ul>"""
+<div class="b"><a href="{INSTALADOR}">Baixar instalador</a><a href="{OVERLAY}" target="_blank" rel="noopener">Ver no GitHub</a></div></li></ul>"""
 indexa(OVERLAY, "Overlay de Desecrated", "Programa no GitHub", "preserved-jawbone.webp", "programa preço well of souls", "")
 desc = "Crafts de Path of Exile 2 explicados em português, etapa por etapa, com ícones do jogo, custos e buscas prontas no trade."
 inicio = f"""<main><section class="abre"><h1>Crafts de Path of Exile 2, etapa por etapa</h1><p>Vídeos e guias da comunidade explicados em português, com os custos e as buscas prontas no trade.</p></section>

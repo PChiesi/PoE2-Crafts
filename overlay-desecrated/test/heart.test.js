@@ -61,4 +61,9 @@ test('Heart of the Well: busca a joia pelo nome', async () => {
   assert.equal(queries[0].name, 'Heart of the Well');
   assert.equal(queries[0].type, 'Diamond');
   assert.equal(queries[0].filters, undefined);
+  for (const q of queries) {
+    assert.deepEqual(q.stats.at(-1), { type: 'not', filters: [{ id: 'pseudo.pseudo_number_of_crafted_mods', value: { min: 1 } }] });
+    // Resistência vinda de runa (rune.* ou pseudo.*) não pode contar.
+    assert.ok(q.stats.slice(0, -1).flatMap((g) => g.filters).every((f) => /^(explicit|fractured|desecrated|crafted)\./.test(f.id)));
+  }
 });
