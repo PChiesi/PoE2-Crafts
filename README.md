@@ -29,6 +29,8 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | Amuleto +4 com Spirit | Diztoh | https://youtu.be/iCCO2VUEHgQ |
 | Amuleto +3 com Spirit | Diztoh | https://youtu.be/dMXYtfgida8 |
 | Heart of the Well | TheMidTierGamer | https://youtu.be/FzEsXOevBtE |
+| Joias de Infiltrator | Método do ChibaTTV, com os mods mais usados no poe.ninja | https://youtu.be/-fKY1DVyGlM |
+| Ruby para Master at Arms | Método do ChibaTTV, com os mods mais usados no poe.ninja | https://youtu.be/-fKY1DVyGlM |
 | Joia de Energy Shield | PaintMasterPoE | https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide |
 | Joia de minions | LilBotQ | https://youtu.be/l5E0ZKaFCq0 |
 | Emerald para projétil | Seoks | https://youtu.be/S9RnW1BcA5A |
@@ -52,6 +54,13 @@ Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as image
 3. Descreva o craft em `conteudo/crafts.json`, com o autor e o link da fonte em `video`. Se a fonte for um guia em texto, preencha também `fonte` com o nome do site, como `Maxroll`. O campo `grupo` diz em que parte do menu lateral ele aparece, e `"destaque": true` escolhe o craft da régua da página inicial.
 4. Preencha `chance` no mesmo arquivo. Em `sorte`, liste só as etapas que dependem de sorte, cada uma com `etapa` (número), `texto`, `pct`, `conta` (de onde vem o número), `falha` (`repete` se dá para tentar de novo na mesma peça, `perde` se não dá) e, se for o caso, `estimativa: true`. Use a quantidade de material da tabela de custo. O total é multiplicado pelo `gerar.py`: vermelho abaixo de 25%, amarelo até 59% e verde a partir de 60%.
 5. Rode `python3 gerar.py` e suba o resultado. Não edite os `index.html` à mão.
+
+Se o método é de um autor, mas os mods são outros, preencha `adaptado` com o texto do crédito.
+
+## Adicionar uma análise
+
+1. Crie `conteudo/analises/<slug>.html`. Cada parte é uma `<section id="...">` que começa com `<h2>`. Uma barra de uso é uma `<table class="uso">` com `<i style="--u:41%"></i>` na primeira célula.
+2. Descreva a análise em `conteudo/analises.json`, com a data e a fonte em `dados`, e rode `python3 gerar.py`.
 
 ## Adicionar um farm
 

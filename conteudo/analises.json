@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "joias-mais-usadas",
+    "menu": "Joias mais usadas",
+    "titulo": "As joias mais usadas nas 5 builds do topo",
+    "resumo": "Quais joias os jogadores usam de verdade, com quais mods e em que proporção. Serve para decidir o que craftar para vender.",
+    "chamada": "Percentual de uso das joias e dos mods em 130 mil personagens, com os guias para craftar cada uma.",
+    "dados": [
+      [
+        "Personagens",
+        "130.474"
+      ],
+      [
+        "Builds",
+        "5, uma por classe"
+      ],
+      [
+        "Fonte",
+        "poe.ninja, 28/12/2026"
+      ]
+    ],
+    "icone": "sapphire.webp"
+  }
+]

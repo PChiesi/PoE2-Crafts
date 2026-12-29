@@ -173,3 +173,14 @@ body{display:block}section{scroll-margin-top:64px}
 #rank h3{margin-top:40px;scroll-margin-top:72px}#rank h3+p{margin:4px 0 12px}
 .rank th:first-child{width:64px}.rank th:nth-child(2),.rank td:nth-child(2){text-align:left;white-space:normal}
 .rank .mod{display:block;line-height:1.3}.rank small{font-size:15px;color:#c9c6e6}.sub{margin-top:36px}.sub~table{margin-top:14px}
+
+/* Barras de uso, nas análises */
+.uso td{position:relative;padding-bottom:18px;border-bottom:0;line-height:1.3}
+.uso td:last-child{font-weight:700;vertical-align:top;width:64px}
+.uso i{position:absolute;left:0;right:0;bottom:6px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--gold) var(--u),#3a3578 var(--u))}
+.uso.grande td{padding:14px 0 24px}.uso.grande td:last-child{font:700 40px/1 "Alegreya SC",serif;font-variant-numeric:lining-nums;width:96px;padding-top:26px}
+.uso.grande i{height:10px;border-radius:5px}
+.colunas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:36px 48px;margin-top:26px}
+.colunas p{margin:2px 0 10px;color:#c9c6e6}
+.num{min-width:640px}
+.texto{margin-top:16px}.texto th:nth-child(n+2),.texto td:nth-child(n+2){text-align:left;white-space:normal;padding-left:16px}

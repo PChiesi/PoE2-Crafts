@@ -7,6 +7,7 @@ A página inicial lê as etapas de lá e se atualiza sozinha.
 
 Guia de Farm é uma área separada, em guia-de-farm/. Os textos ficam em
 conteudo/farm/<slug>.html, a lista em conteudo/farm.json e as imagens em img/farm/.
+Análises ficam em conteudo/analises/<slug>.html, com a lista em conteudo/analises.json.
 Marcadores aceitos no texto: {{t 9:42}} liga ao minuto do vídeo,
 {{img nome|legenda}} mostra img/farm/nome.webp e {{anim nome|legenda}} mostra a
 animação, com nome-parado.webp para quem desativou movimento.
@@ -20,6 +21,7 @@ URL = "https://pchiesi.github.io/PoE2-Crafts/"
 SITE = "PoE2 Crafts"
 crafts = json.loads((RAIZ / "conteudo/crafts.json").read_text("utf-8"))
 farms = json.loads((RAIZ / "conteudo/farm.json").read_text("utf-8"))
+analises = json.loads((RAIZ / "conteudo/analises.json").read_text("utf-8"))
 
 RODAPE = """<footer><p>Os crafts são dos autores creditados em cada página. Este site só organiza os passos em português, com buscas prontas no trade.</p>
 <p>Site de fã, sem ligação com a Grinding Gear Games. Path of Exile 2 e as imagens dos itens pertencem à Grinding Gear Games.</p></footer>"""
@@ -33,8 +35,13 @@ def areas(base, farm):
 
 
 def menu(base, atual=None, secoes=()):
-    """Menu lateral: crafts por grupo e, no craft aberto, os atalhos da página."""
+    """Menu lateral: análises, crafts por grupo e, na página aberta, os atalhos dela."""
     grupos = {}
+    for a in analises:
+        aqui = a is atual
+        sub = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in secoes) if aqui else ""
+        grupos.setdefault("Análises", []).append(
+            f'<li><a class="m" href="{base}{a["slug"]}/"{" aria-current=page" if aqui else ""}><span><img src="{base}img/{a["icone"]}" alt="" width="40" height="40"></span>{e(a["menu"])}</a>{f"<ul>{sub}</ul>" if sub else ""}</li>')
     for c in crafts:
         img, larg, alt = c["icone"]
         aqui = c is atual
@@ -110,10 +117,15 @@ def etapas(html):
     return re.findall(r'<li><div><h3>(.*?)</h3>.*?</div>(<div class="c.*?</ul></div>)', html, re.S)
 
 
+def autoria(c):
+    """"adaptado" no crafts.json troca o crédito quando o método é do autor, mas os mods são outros."""
+    return e(c.get("adaptado", f"Craft de {c['autor']}"))
+
+
 def credito(c):
     # "fonte" no crafts.json indica um guia em texto. Sem ela, a fonte é um vídeo do YouTube.
     chamada = f'Leia o guia original no {e(c["fonte"])}' if "fonte" in c else "Assista ao vídeo original no YouTube"
-    return f'<p class="credito"><b>Craft de {e(c["autor"])}</b><br><a href="{c["video"]}" target="_blank" rel="noopener">{chamada}</a></p>'
+    return f'<p class="credito"><b>{autoria(c)}</b><br><a href="{c["video"]}" target="_blank" rel="noopener">{chamada}</a></p>'
 
 
 def numero(p):
@@ -192,7 +204,7 @@ for c in crafts:
     (pasta / "index.html").write_text(pagina(f"{c['titulo']} | {SITE}", c["resumo"], corpo, "../", f"{URL}{c['slug']}/", menu("../", c, secoes)), "utf-8")
 
     grupos.setdefault(c["grupo"], []).append(f"""<li class="linha"><div class="foto"><img src="img/{img}" alt="" width="{larg}" height="{alt}"></div>
-<div><h3><a href="{c['slug']}/">{e(c['titulo'])}</a></h3><p>{e(c['chamada'])}</p><p class="autor">Craft de {e(c['autor'])}, <a href="{c['video']}" target="_blank" rel="noopener">{f"guia no {e(c['fonte'])}" if "fonte" in c else "vídeo no YouTube"}</a></p></div>
+<div><h3><a href="{c['slug']}/">{e(c['titulo'])}</a></h3><p>{e(c['chamada'])}</p><p class="autor">{autoria(c)}, <a href="{c['video']}" target="_blank" rel="noopener">{f"guia no {e(c['fonte'])}" if "fonte" in c else "vídeo no YouTube"}</a></p></div>
 <div>{mini(c)}{dados(c, passos)}</div></li>""")
 
     # A régua da página inicial usa o craft marcado com "destaque" no crafts.json
@@ -205,9 +217,23 @@ for c in crafts:
 <div><div class="palco">{cartoes}</div>
 <label class="regua" hidden><output></output><input type="range" min="1" max="{len(passos)}" value="{len(passos)}" aria-label="Etapa do craft"></label></div></section>"""
 
+# Análises: páginas de dados, sem etapas nem chance de sucesso
+linhas = ""
+for a in analises:
+    html = (RAIZ / f"conteudo/analises/{a['slug']}.html").read_text("utf-8")
+    secoes = re.findall(r'<section[^>]*id="([\w-]+)"[^>]*><h2>(.*?)</h2>', html)
+    assert len(secoes) == html.count("<section"), a["slug"]
+    fatos = "<dl>" + "".join(f"<dt>{e(x)}</dt><dd>{e(y)}</dd>" for x, y in a["dados"]) + "</dl>"
+    corpo = f"""<header><div><h1>{e(a['titulo'])}</h1><p>{e(a['resumo'])}</p></div><div>{fatos}</div></header>
+<main>{html}</main>"""
+    (RAIZ / a["slug"]).mkdir(exist_ok=True)
+    (RAIZ / a["slug"] / "index.html").write_text(pagina(f"{a['titulo']} | {SITE}", a["resumo"], corpo, "../", f"{URL}{a['slug']}/", menu("../", a, secoes)), "utf-8")
+    linhas += f"""<li class="linha"><div class="foto"><img src="img/{a['icone']}" alt="" width="112" height="112"></div>
+<div><h3><a href="{a['slug']}/">{e(a['titulo'])}</a></h3><p>{e(a['chamada'])}</p></div>{fatos}</li>"""
+
 desc = "Crafts de Path of Exile 2 explicados em português, etapa por etapa, com ícones do jogo, custos e buscas prontas no trade."
 inicio = f"""<main><section class="abre"><h1>Crafts de Path of Exile 2, etapa por etapa</h1><p>Vídeos e guias da comunidade explicados em português, com os custos e as buscas prontas no trade.</p></section>
-<section class="lista">{''.join(f'<h2>{e(g)}</h2><ul>{"".join(ls)}</ul>' for g, ls in grupos.items())}</section>
+<section class="lista"><h2>Análises</h2><ul>{linhas}</ul>{''.join(f'<h2>{e(g)}</h2><ul>{"".join(ls)}</ul>' for g, ls in grupos.items())}</section>
 {destaque}</main>"""
 (RAIZ / "index.html").write_text(pagina(f"{SITE} | Path of Exile 2 em português", desc, inicio, "", URL, menu("")), "utf-8")
 
@@ -232,4 +258,4 @@ desc = "Guias de farm de Path of Exile 2 em português, passo a passo, com image
 corpo = f"""<main><section class="abre"><h1>Guia de Farm</h1><p>Estratégias da comunidade para ganhar moeda, explicadas passo a passo, com imagens e animações das mecânicas.</p></section>
 <section class="lista"><ul>{linhas}</ul></section></main>"""
 (RAIZ / "guia-de-farm/index.html").write_text(pagina(f"Guia de Farm | {SITE}", desc, corpo, "../", f"{URL}guia-de-farm/", menu_farm("../"), RODAPE_FARM), "utf-8")
-print(f"{len(crafts)} crafts e {len(farms)} farms gerados")
+print(f"{len(analises)} análises, {len(crafts)} crafts e {len(farms)} farms gerados")

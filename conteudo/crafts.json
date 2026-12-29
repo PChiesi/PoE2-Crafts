@@ -1059,6 +1059,96 @@
     }
   },
   {
+    "slug": "joias-infiltrator",
+    "menu": "Joias de Infiltrator",
+    "icone": [
+      "emerald.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft das joias de Infiltrator",
+    "resumo": "Emerald, Sapphire e Ruby com os mods que os Infiltrators mais usam. Um Liquid de cerca de 10 Exalted coloca o bônus que a build procura, com 50% de chance por joia.",
+    "chamada": "As joias que os Infiltrators mais usam, com o bônus das três cores.",
+    "custo": "A base mais cerca de 10 Exalted do Liquid",
+    "risco": "50% de chance de perder o sufixo bom",
+    "imagem": [
+      "emerald.webp",
+      112,
+      112
+    ],
+    "item": "Emerald",
+    "nota": "A mais usada das três",
+    "mods": [
+      "11% increased Elemental Damage",
+      "11% increased Damage with Bows",
+      "16% increased Critical Damage Bonus",
+      "Blind Enemies on Hit"
+    ],
+    "etapas": "4 na Emerald, e o mesmo nas outras duas",
+    "grupo": "Joias",
+    "autor": "ChibaTTV",
+    "adaptado": "Método do ChibaTTV, com os mods mais usados no poe.ninja",
+    "video": "https://youtu.be/-fKY1DVyGlM",
+    "atualizado": "28/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 3,
+          "texto": "O Liquid tira o sufixo ruim",
+          "pct": 50,
+          "conta": "Ele tira um dos dois sufixos, e isso vale para cada joia",
+          "falha": "perde"
+        }
+      ],
+      "nota": "A chance é por joia. Quando falha, sobram os dois prefixos e o bônus do Liquid, que ainda podem vender por menos."
+    }
+  },
+  {
+    "slug": "ruby-master-at-arms",
+    "menu": "Ruby de Master at Arms",
+    "icone": [
+      "ruby.webp",
+      40,
+      40
+    ],
+    "titulo": "Craft de Ruby para Master at Arms",
+    "resumo": "A build mais jogada da liga usa Ruby com Rage on Melee Hit. O Liquid Despair garante esse mod, e metade das vezes você fica com os quatro mods bons.",
+    "chamada": "Rage on Melee Hit garantido, para a build mais jogada da liga.",
+    "custo": "A base mais cerca de 40 Exalted do Liquid",
+    "risco": "50% de chance de perder o sufixo bom",
+    "imagem": [
+      "ruby.webp",
+      112,
+      112
+    ],
+    "item": "Ruby",
+    "nota": "Exemplo do resultado procurado",
+    "mods": [
+      "11% increased Damage with Swords",
+      "10% increased Global Physical Damage",
+      "10% increased amount of Life Leeched",
+      "Gain 1 Rage on Melee Hit"
+    ],
+    "grupo": "Joias",
+    "autor": "ChibaTTV",
+    "adaptado": "Método do ChibaTTV, com os mods mais usados no poe.ninja",
+    "video": "https://youtu.be/-fKY1DVyGlM",
+    "atualizado": "28/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 3,
+          "texto": "O Liquid tira o sufixo ruim",
+          "pct": 50,
+          "conta": "Ele tira um dos dois sufixos. A regra vem do vídeo, que usa outro Liquid",
+          "falha": "perde",
+          "estimativa": true
+        }
+      ],
+      "nota": "Rage on Melee Hit entra sempre. Quando falha, sobram Rage e os dois prefixos, que ainda podem vender por menos."
+    }
+  },
+  {
     "slug": "heart-of-the-well",
     "grupo": "Joias",
     "menu": "Heart of the Well",
