@@ -1,6 +1,6 @@
 {
   "name": "overlay-desecrated",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Overlay de Desecrated para o Path of Exile 2",
   "main": "src/main.js",
@@ -34,7 +34,13 @@
       "ui",
       "data",
       "terceiros",
-      "config.json"
+      "config.json",
+      "!**/node_modules/tesseract.js-core/*.wasm.js",
+      "!**/node_modules/tesseract.js-core/*-lstm.*",
+      "!**/node_modules/@tesseract.js-data/eng/4.0.0",
+      "!**/node_modules/zlibjs/bin/!(node-zlib.js)",
+      "!**/node_modules/tesseract.js/{docs,dist}",
+      "!**/*.map"
     ],
     "win": {
       "icon": "icone.png"
@@ -44,7 +50,10 @@
       "installerLanguages": [
         "pt_BR"
       ],
-      "language": "1046"
-    }
+      "language": "1046",
+      "differentialPackage": false
+    },
+    "compression": "maximum",
+    "afterPack": "./enxugar.js"
   }
 }
