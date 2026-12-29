@@ -117,7 +117,7 @@ class Trade {
   // Etapa 1: por quanto começam a ser anunciados os itens deste tipo com o mod.
   async modPrice(item, entry, isCancelled = () => false) {
     this.share = SHARE.list;
-    const key = `${this.league}|${item.tradeCategory}|${entry.id}`;
+    const key = `${this.league}|${item.tradeCategory}|${entry.id}|sem craftado`;
     const hit = this.cache[key];
     if (hit && hit.at > Date.now() - DAY) return hit;
     const found = await this.search(query(item, entry.parts.map((p) => statGroup(p.stat, true))), isCancelled);
@@ -159,9 +159,12 @@ function statGroup(stat, exclusive, min) {
   return { type: 'count', value: { min: 1 }, filters: kinds.map((k) => statFilter(k, stat, min)) };
 }
 
+// Item com mod craftado tem preço próprio e fica fora de todas as buscas.
+const NOT_CRAFTED = { type: 'not', filters: [{ id: 'pseudo.pseudo_number_of_crafted_mods', value: { min: 1 } }] };
+
 const query = (item, stats) => ({
   status: { option: 'securable' },
-  stats: stats.length ? stats : [{ type: 'and', filters: [] }],
+  stats: [...stats, NOT_CRAFTED],
   ...(item.unique ? { name: item.unique, type: item.base }
     : { filters: { type_filters: { filters: { category: { option: item.tradeCategory }, rarity: { option: 'rare' } } } } }),
 });
