@@ -192,9 +192,13 @@ def autoria(c):
     return e(c.get("adaptado", f"Craft de {c['autor']}"))
 
 
+def rede(c):
+    return "TikTok" if "tiktok.com" in c["video"] else "YouTube"
+
+
 def credito(c):
-    # "fonte" no crafts.json indica um guia em texto. Sem ela, a fonte é um vídeo do YouTube.
-    chamada = f'Leia o guia original no {e(c["fonte"])}' if "fonte" in c else "Assista ao vídeo original no YouTube"
+    # "fonte" no crafts.json indica um guia em texto. Sem ela, a fonte é um vídeo do YouTube ou do TikTok.
+    chamada = f'Leia o guia original no {e(c["fonte"])}' if "fonte" in c else f"Assista ao vídeo original no {rede(c)}"
     return f'<p class="credito"><b>{autoria(c)}</b><br><a href="{c["video"]}" target="_blank" rel="noopener">{chamada}</a></p>'
 
 
@@ -276,7 +280,7 @@ for c in crafts:
     indexa(f"{c['slug']}/", c["titulo"], " e ".join(c["tipo"]) if len(c["tipo"]) < 3 else "Joias de três cores", c["icone"][0],
            " ".join([c["menu"], c["item"], c["autor"], *c["tipo"], *(TIPOS[t] for t in c["tipo"]), *c["mods"]]), f"{c['resumo']} {c['chamada']} {html}")
     grupos.setdefault(c["grupo"], []).append(f"""<li class="linha"><div class="foto"><img src="img/{img}" alt="" width="{larg}" height="{alt}"></div>
-<div><h3><a href="{c['slug']}/">{e(c['titulo'])}</a></h3><p>{e(c['chamada'])}</p><p class="autor">{autoria(c)}, <a href="{c['video']}" target="_blank" rel="noopener">{f"guia no {e(c['fonte'])}" if "fonte" in c else "vídeo no YouTube"}</a></p></div>
+<div><h3><a href="{c['slug']}/">{e(c['titulo'])}</a></h3><p>{e(c['chamada'])}</p><p class="autor">{autoria(c)}, <a href="{c['video']}" target="_blank" rel="noopener">{f"guia no {e(c['fonte'])}" if "fonte" in c else f"vídeo no {rede(c)}"}</a></p></div>
 <div>{mini(c)}{dados(c, passos)}</div></li>""")
 
     # A régua da página inicial usa o craft marcado com "destaque" no crafts.json

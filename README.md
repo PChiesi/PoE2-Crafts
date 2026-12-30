@@ -26,6 +26,7 @@ Os crafts são dos autores dos vídeos e guias. Este site só organiza os passos
 | Elmo com 500 de Energy Shield | soul_gaming | https://youtu.be/Y9gX-ycu8A8 |
 | Robe com Heart of Ice | animeprincess, com método de xshiroo | https://mobalytics.gg/poe-2/guides/cold-spellcaster-es-body-armour-heart-of-ice-crafting-guide |
 | Abyssal Cuirass com Armour | SaVeQ | https://youtu.be/prQjetKypAA |
+| Amuleto +4 com Rarity, vida e resistência | Ronarray | https://www.tiktok.com/@ronarray_poe2/video/7724531303399296269 |
 | Amuleto +4 com Spirit | Diztoh | https://youtu.be/iCCO2VUEHgQ |
 | Amuleto +3 com Spirit | Diztoh | https://youtu.be/dMXYtfgida8 |
 | Heart of the Well | TheMidTierGamer | https://youtu.be/FzEsXOevBtE |

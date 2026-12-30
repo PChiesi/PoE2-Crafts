@@ -959,6 +959,70 @@
     }
   },
   {
+    "slug": "amuleto-4-rarity",
+    "grupo": "Anéis e amuletos",
+    "tipo": [
+      "Amuletos"
+    ],
+    "menu": "Amuleto +4 com Rarity e vida",
+    "icone": [
+      "gold-amulet.webp",
+      39,
+      40
+    ],
+    "titulo": "Craft de amuleto +4 com Rarity, vida e resistência",
+    "resumo": "Um Gold Amulet com +4 em Melee Skills, 50 de Spirit, vida e duas resistências. São dez etapas, com o +3 fraturado do começo ao fim. É um craft caro.",
+    "chamada": "Gold Amulet com +4 em Melee Skills, Spirit, vida e duas resistências. O autor mostra parecidos a partir de 260 Divines.",
+    "video": "https://www.tiktok.com/@ronarray_poe2/video/7724531303399296269",
+    "custo": "Cerca de 60 Divines, sem a base",
+    "risco": "Se a vida não vier, cada nova tentativa custa cerca de 25 Divines",
+    "imagem": [
+      "gold-amulet-grande.webp",
+      195,
+      198
+    ],
+    "item": "Gold Amulet",
+    "nota": "Resultado do vídeo, com 35% de qualidade",
+    "mods": [
+      "+4 to Level of all Melee Skills",
+      "+50 to Spirit",
+      "+137 to maximum Life",
+      "+18% to all Elemental Resistances",
+      "+38% to Cold Resistance",
+      "17% increased Rarity of Items found"
+    ],
+    "autor": "Ronarray",
+    "atualizado": "29/12/2026",
+    "chance": {
+      "sorte": [
+        {
+          "etapa": 3,
+          "texto": "Tirar Spirit T1 ou T2 com Chaos",
+          "pct": 63,
+          "conta": "184 Chaos, a média até sair, dão 63% de chance",
+          "falha": "repete"
+        },
+        {
+          "etapa": 8,
+          "texto": "Conseguir as duas resistências",
+          "pct": 58,
+          "conta": "Quatro tentativas, com 50% em cada uma. Esses 50% são estimativa nossa, porque o efeito exato do Omen com 40% de qualidade não é público",
+          "falha": "repete",
+          "estimativa": true
+        },
+        {
+          "etapa": 9,
+          "texto": "Revelar vida",
+          "pct": 40,
+          "conta": "Uma revelação com Abyssal Echoes, que mostra até seis opções",
+          "falha": "repete",
+          "estimativa": true
+        }
+      ],
+      "nota": "O +3 fraturado e a qualidade máxima nunca se perdem. Errar custa mais material, mas não estraga o amuleto. A chance de fraturar a base por conta própria não entra na conta."
+    }
+  },
+  {
     "slug": "amuleto-4-spirit",
     "grupo": "Anéis e amuletos",
     "tipo": [
